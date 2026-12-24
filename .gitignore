@@ -2,6 +2,7 @@
 *.blend
 *.blend[0-9]*
 !cameras/cinema-cameras-r85.blend
+!cameras/detail-cameras-r85.blend
 *.part
 
 # Simulation cache and secrets

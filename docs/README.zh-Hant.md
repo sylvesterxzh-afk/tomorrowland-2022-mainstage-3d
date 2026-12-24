@@ -1,10 +1,12 @@
 # Tomorrowland 2022 Mainstage
 
-[简体中文](../README.md) · **繁體中文** · [English](README.en.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [日本語](README.ja.md)
+[English](../README.md) · [简体中文](README.zh-Hans.md) · **繁體中文** · [Deutsch](README.de.md) · [Español](README.es.md) · [日本語](README.ja.md)
 
 <a href="../renders/cinema/01-golden-hour-hero.jpg"><img src="../renders/preview/cinema-01-golden-hour-hero.jpg" width="100%" alt="逆光全景"></a>
 
 Tomorrowland 2022 主舞台的完整 Blender 場景，由 Vertex Studio 製作（[VertexStudio.au](https://vertexstudio.au)）。從主塔、雙翼、拱廊、天文臺到 DJ 臺和整片場地，都在同一個檔案裡，可以切換日間、日落、黃昏演出和夜間燈光。目前版本為 **R85**。
+
+> 僅限個人學習使用。商業用途須同時取得 Tomorrowland 權利人和 Vertex Studio 的書面同意，見 [授權條款](../LICENSE.md)。
 
 ## 成果亮點
 
@@ -12,7 +14,7 @@ Tomorrowland 2022 主舞台的完整 Blender 場景，由 Vertex Studio 製作�
 - **五套燈光**：日間、黃金時刻、夜間、日落、黃昏演出。每個演出場景除太陽外有 1,161 盞燈。
 - **演出時間軸**：夜間場景共 3,793 影格，24 fps，約 2 分 38 秒。
 - **電影機位**：15 個帶對焦和景深的機位，另存成一個可附加的檔案。
-- **近景細節**：守護者雕塑、黃道帶銘文、星象儀和望遠鏡，都可以拍特寫。
+- **近景細節**：DJ 設備、線陣吊架、遮陽傘骨架、舞臺燈具和守護者雕塑，都可以拍特寫。
 
 ## 效果圖
 
@@ -43,11 +45,36 @@ Tomorrowland 2022 主舞台的完整 Blender 場景，由 Vertex Studio 製作�
 <tr><td colspan="1" align="center"><a href="../renders/cinema/14-dusk-arcade.jpg"><img src="../renders/preview/cinema-14-dusk-arcade.jpg" width="100%" alt="黃昏拱廊"></a><br><sub>黃昏拱廊</sub></td><td colspan="1" align="center"><a href="../renders/cinema/15-dusk-stage-side.jpg"><img src="../renders/preview/cinema-15-dusk-stage-side.jpg" width="100%" alt="黃昏舞臺側面"></a><br><sub>黃昏舞臺側面</sub></td></tr>
 </table>
 
-### 細節特寫
+### DJ 臺
+
+<table>
+<tr><td colspan="1" align="center"><a href="../renders/detail-r85/06-mixer-top-down.jpg"><img src="../renders/preview/detail-r85-06-mixer-top-down.jpg" width="100%" alt="俯視混音臺"></a><br><sub>俯視混音臺</sub></td><td colspan="1" align="center"><a href="../renders/detail-r85/07-booth-key-light.jpg"><img src="../renders/preview/detail-r85-07-booth-key-light.jpg" width="100%" alt="DJ 臺桁架燈"></a><br><sub>DJ 臺桁架燈</sub></td></tr>
+</table>
+
+### 音響與燈光
+
+<table>
+<tr><td colspan="3" align="center"><a href="../renders/detail-r85/03-inner-array-from-above.jpg"><img src="../renders/preview/detail-r85-03-inner-array-from-above.jpg" width="100%" alt="俯視內側線陣"></a><br><sub>俯視內側線陣</sub></td><td colspan="3" align="center"><a href="../renders/detail-r85/11-pit-speakers.jpg"><img src="../renders/preview/detail-r85-11-pit-speakers.jpg" width="100%" alt="臺前音箱"></a><br><sub>臺前音箱</sub></td></tr>
+<tr><td colspan="2" align="center"><a href="../renders/detail-r85/19-tower-head-lights.jpg"><img src="../renders/preview/detail-r85-19-tower-head-lights.jpg" width="100%" alt="音響塔頂燈具"></a><br><sub>音響塔頂燈具</sub></td><td colspan="2" align="center"><a href="../renders/detail-r85/08-moving-head.jpg"><img src="../renders/preview/detail-r85-08-moving-head.jpg" width="100%" alt="搖頭燈"></a><br><sub>搖頭燈</sub></td><td colspan="2" align="center"><a href="../renders/detail-r85/10-arch-light.jpg"><img src="../renders/preview/detail-r85-10-arch-light.jpg" width="100%" alt="拱門燈具"></a><br><sub>拱門燈具</sub></td></tr>
+</table>
+
+### 場地設備
+
+<table>
+<tr><td colspan="2" align="center"><a href="../renders/detail-r85/04-parasol-frame.jpg"><img src="../renders/preview/detail-r85-04-parasol-frame.jpg" width="100%" alt="遮陽傘骨架"></a><br><sub>遮陽傘骨架</sub></td><td colspan="2" align="center"><a href="../renders/detail-r85/13-broadcast-camera.jpg"><img src="../renders/preview/detail-r85-13-broadcast-camera.jpg" width="100%" alt="攝影機操作側"></a><br><sub>攝影機操作側</sub></td><td colspan="2" align="center"><a href="../renders/detail-r85/20-fountain-nozzles.jpg"><img src="../renders/preview/detail-r85-20-fountain-nozzles.jpg" width="100%" alt="噴泉噴管"></a><br><sub>噴泉噴管</sub></td></tr>
+</table>
+
+### 建築細節
+
+<table>
+<tr><td colspan="1" align="center"><a href="../renders/detail-r85/15-mast-crown.jpg"><img src="../renders/preview/detail-r85-15-mast-crown.jpg" width="100%" alt="主塔羽翼"></a><br><sub>主塔羽翼</sub></td><td colspan="1" align="center"><a href="../renders/detail/10-telescope.jpg"><img src="../renders/preview/detail-10-telescope.jpg" width="100%" alt="望遠鏡"></a><br><sub>望遠鏡</sub></td></tr>
+</table>
+
+### 雕塑與裝飾
 
 <table>
 <tr><td colspan="2" align="center"><a href="../renders/detail/01-cupola-guardian.jpg"><img src="../renders/preview/detail-01-cupola-guardian.jpg" width="100%" alt="守護者雕塑"></a><br><sub>守護者雕塑</sub></td><td colspan="2" align="center"><a href="../renders/detail/06-zodiac-ring.jpg"><img src="../renders/preview/detail-06-zodiac-ring.jpg" width="100%" alt="黃道帶銘文"></a><br><sub>黃道帶銘文</sub></td><td colspan="2" align="center"><a href="../renders/detail/07-orrery.jpg"><img src="../renders/preview/detail-07-orrery.jpg" width="100%" alt="星象儀"></a><br><sub>星象儀</sub></td></tr>
-<tr><td colspan="2" align="center"><a href="../renders/detail/08-booth-emblem.jpg"><img src="../renders/preview/detail-08-booth-emblem.jpg" width="100%" alt="DJ 臺徽章"></a><br><sub>DJ 臺徽章</sub></td><td colspan="2" align="center"><a href="../renders/detail/10-telescope.jpg"><img src="../renders/preview/detail-10-telescope.jpg" width="100%" alt="望遠鏡"></a><br><sub>望遠鏡</sub></td><td colspan="2" align="center"><a href="../renders/detail/05-arcade-bust.jpg"><img src="../renders/preview/detail-05-arcade-bust.jpg" width="100%" alt="拱廊守護者"></a><br><sub>拱廊守護者</sub></td></tr>
+<tr><td colspan="3" align="center"><a href="../renders/detail/08-booth-emblem.jpg"><img src="../renders/preview/detail-08-booth-emblem.jpg" width="100%" alt="DJ 臺徽章"></a><br><sub>DJ 臺徽章</sub></td><td colspan="3" align="center"><a href="../renders/detail/05-arcade-bust.jpg"><img src="../renders/preview/detail-05-arcade-bust.jpg" width="100%" alt="拱廊守護者"></a><br><sub>拱廊守護者</sub></td></tr>
 </table>
 
 ### 地板標誌
@@ -57,7 +84,7 @@ Tomorrowland 2022 主舞台的完整 Blender 場景，由 Vertex Studio 製作�
 <tr><td colspan="1" align="center"><a href="../renders/floor-logo/01-floor-logo-stage.jpg"><img src="../renders/preview/floor-logo-01-floor-logo-stage.jpg" width="100%" alt="日落時的地板標誌"></a><br><sub>日落時的地板標誌</sub></td><td colspan="1" align="center"><a href="../renders/floor-logo/03-floor-logo-dusk.jpg"><img src="../renders/preview/floor-logo-03-floor-logo-dusk.jpg" width="100%" alt="黃昏時的地板標誌"></a><br><sub>黃昏時的地板標誌</sub></td></tr>
 </table>
 
-<sub>全景、細節特寫和「黃昏舞臺」是在 R84 階段算圖的，其餘為 R85。</sub>
+<sub>全景、「黃昏舞臺」和「雕塑與裝飾」是在 R84 階段算圖的，其餘為 R85。</sub>
 
 ## 技術參數
 
@@ -156,20 +183,41 @@ Tomorrowland 2022 主舞台的完整 Blender 場景，由 Vertex Studio 製作�
 - 太陽方位、強度和薄霧只在算圖時設定，**沒有儲存在模型或機位檔案裡**。
 - 算圖輸出為 16-bit PNG，之後統一做分離色調、高光暈、暗角和底片顆粒。儲存庫裡是 JPEG（品質 93，4:4:4）。
 
+### 細節機位
+
+11 個機位儲存在 [`detail-cameras-r85.blend`](../cameras/detail-cameras-r85.blend)。全部使用場景 04 第 85 影格，3000 × 2000，最大取樣 128，自適應閾值 0.02，光斑比例 1.2。太陽為檔案預設，算圖時另加密度 0.0004 的薄霧（未儲存）。
+
+| # | 畫面 | 焦距 | 光圈 | 對焦距離 | 位置 x / y / z (m) | 曝光 (EV) |
+|---:|---|---:|---:|---:|---|---:|
+| 03 | [俯視內側線陣](../renders/detail-r85/03-inner-array-from-above.jpg) | 38 mm | f/1.6 | 9.5 m | -8.2 / -19.2 / 26.6 | 0.95 |
+| 04 | [遮陽傘骨架](../renders/detail-r85/04-parasol-frame.jpg) | 18 mm | f/3.5 | 2.3 m | 17.45 / -43.25 / 1.1 | 1.00 |
+| 06 | [俯視混音臺](../renders/detail-r85/06-mixer-top-down.jpg) | 35 mm | f/3.5 | 1.0 m | 0 / -14.25 / 4.55 | 0.90 |
+| 07 | [DJ 臺桁架燈](../renders/detail-r85/07-booth-key-light.jpg) | 60 mm | f/2.8 | 2.0 m | -2.6 / -17.9 / 3.4 | 0.90 |
+| 08 | [搖頭燈](../renders/detail-r85/08-moving-head.jpg) | 48 mm | f/2.0 | 2.3 m | -8.3 / -45.6 / 1.75 | 0.65 |
+| 10 | [拱門燈具](../renders/detail-r85/10-arch-light.jpg) | 55 mm | f/2.8 | 2.1 m | 12.4 / -5.4 / 5.1 | 0.85 |
+| 11 | [臺前音箱](../renders/detail-r85/11-pit-speakers.jpg) | 40 mm | f/2.0 | 3.5 m | -4.6 / -26.4 / 0.9 | 0.65 |
+| 13 | [攝影機操作側](../renders/detail-r85/13-broadcast-camera.jpg) | 42 mm | f/2.0 | 2.0 m | -5 / -51.2 / 2.55 | 0.60 |
+| 15 | [主塔羽翼](../renders/detail-r85/15-mast-crown.jpg) | 26 mm | f/2.0 | 6.8 m | 3.6 / -2.4 / 55.5 | 0.60 |
+| 19 | [音響塔頂燈具](../renders/detail-r85/19-tower-head-lights.jpg) | 44 mm | f/2.0 | 5.0 m | -28.4 / -21.2 / 23.6 | 0.95 |
+| 20 | [噴泉噴管](../renders/detail-r85/20-fountain-nozzles.jpg) | 50 mm | f/2.0 | 2.7 m | -3.5 / -46.3 / 1.55 | 0.60 |
+
 ## 目錄
 
 ```text
 .
 ├── cameras/
-│   └── cinema-cameras-r85.blend    15 個電影機位
+│   ├── cinema-cameras-r85.blend    15 個電影機位
+│   └── detail-cameras-r85.blend    11 個細節機位
 ├── docs/                           其他語言的 README
 ├── renders/
 │   ├── cinema/                     15 張電影算圖（R85）
 │   ├── detail/                     20 張細節與全景（R84）
+│   ├── detail-r85/                 11 張細節特寫（R85）
 │   ├── floor-logo/                 3 張地板標誌（R85）
 │   └── preview/                    README 用的預覽圖
 ├── scripts/
 │   └── join-model.ps1              合併模型分卷並校驗
+├── LICENSE.md                      個人學習授權條款
 └── SHA256SUMS.txt
 ```
 
@@ -223,10 +271,13 @@ CO2 和煙火使用 Mantaflow 快取，體積約 22.7 GB，不在儲存庫內。
 | `co2-right-v17-persistent` | 160 |
 | `pyro-ascent-v17-complete-burn` | 192 |
 
-## 版權
+## 授權與版權
 
-© 2026 Vertex Studio。保留所有權利，未經書面許可不得複製、散布或用於商業用途。
+© 2026 Vertex Studio。保留所有權利。**本專案僅授權個人學習使用。**完整條款見 [LICENSE.md](../LICENSE.md)。
 
-- Tomorrowland 的名稱和標誌歸其權利人所有。
+- **商業用途**：須同時取得 Tomorrowland 相關權利人和 Vertex Studio 的書面同意，只有一方同意無效。
+- **重新發布**：未經 Vertex Studio 書面同意，不得散布模型、算圖或其修改版。
+- **授權聯絡**：[Support@VertexStudio.au](mailto:Support@VertexStudio.au)
+- Tomorrowland 的名稱、標誌和舞臺設計歸其權利人所有，本授權不包含這些權利。
 - 部分貼圖和 HDRI 來自 [Poly Haven](https://polyhaven.com)（CC0）。
 - 模型內打包的現場參考照片僅用於建模比對，版權歸原作者所有。

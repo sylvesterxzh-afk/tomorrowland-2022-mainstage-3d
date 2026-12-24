@@ -1,10 +1,12 @@
 # Tomorrowland 2022 Mainstage
 
-[简体中文](../README.md) · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · **Deutsch** · [Español](README.es.md) · [日本語](README.ja.md)
+[English](../README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · **Deutsch** · [Español](README.es.md) · [日本語](README.ja.md)
 
 <a href="../renders/cinema/01-golden-hour-hero.jpg"><img src="../renders/preview/cinema-01-golden-hour-hero.jpg" width="100%" alt="Bühne im Gegenlicht"></a>
 
 Eine vollständige Blender-Szene der Hauptbühne von Tomorrowland 2022, erstellt von Vertex Studio ([VertexStudio.au](https://vertexstudio.au)). Hauptmast, Flügel, Arkaden, Observatorien, DJ-Pult und das gesamte Gelände liegen in einer Datei. Umschalten lässt sich zwischen Tageslicht, tief stehender Sonne, Show in der Dämmerung und Nacht. Die aktuelle Version ist **R85**.
+
+> Nur für das persönliche Lernen. Kommerzielle Nutzung erfordert die schriftliche Zustimmung der Rechteinhaber von Tomorrowland und von Vertex Studio. Siehe [Lizenz](../LICENSE.md).
 
 ## Höhepunkte
 
@@ -12,7 +14,7 @@ Eine vollständige Blender-Szene der Hauptbühne von Tomorrowland 2022, erstellt
 - **Fünf Lichtstimmungen**: Tageslicht, goldene Stunde, Nacht, tief stehende Sonne und Show in der Dämmerung. Jede Show-Szene enthält neben der Sonne 1.161 Lichter.
 - **Show-Timeline**: Die Nachtszene umfasst 3.793 Bilder bei 24 fps, etwa 2 min 38 s.
 - **Kinokameras**: 15 Kameras mit Fokus und Schärfentiefe in einer eigenen Datei zum Anhängen.
-- **Details für Nahaufnahmen**: Wächterskulpturen, Tierkreis-Inschriften, Planetenmodell und Teleskop sind auch aus der Nähe ausgearbeitet.
+- **Details für Nahaufnahmen**: Das DJ-Equipment, die Aufhängung der Line-Arrays, die Gestelle der Sonnenschirme, die Scheinwerfer und die Wächterskulpturen sind auch aus der Nähe ausgearbeitet.
 
 ## Galerie
 
@@ -43,11 +45,36 @@ Ein Klick auf ein Bild öffnet es in voller Größe.
 <tr><td colspan="1" align="center"><a href="../renders/cinema/14-dusk-arcade.jpg"><img src="../renders/preview/cinema-14-dusk-arcade.jpg" width="100%" alt="Arkade in der Dämmerung"></a><br><sub>Arkade in der Dämmerung</sub></td><td colspan="1" align="center"><a href="../renders/cinema/15-dusk-stage-side.jpg"><img src="../renders/preview/cinema-15-dusk-stage-side.jpg" width="100%" alt="Bühnenseite in der Dämmerung"></a><br><sub>Bühnenseite in der Dämmerung</sub></td></tr>
 </table>
 
-### Details
+### DJ-Pult
+
+<table>
+<tr><td colspan="1" align="center"><a href="../renders/detail-r85/06-mixer-top-down.jpg"><img src="../renders/preview/detail-r85-06-mixer-top-down.jpg" width="100%" alt="Mischpult von oben"></a><br><sub>Mischpult von oben</sub></td><td colspan="1" align="center"><a href="../renders/detail-r85/07-booth-key-light.jpg"><img src="../renders/preview/detail-r85-07-booth-key-light.jpg" width="100%" alt="Scheinwerfer am DJ-Pult"></a><br><sub>Scheinwerfer am DJ-Pult</sub></td></tr>
+</table>
+
+### Ton und Licht
+
+<table>
+<tr><td colspan="3" align="center"><a href="../renders/detail-r85/03-inner-array-from-above.jpg"><img src="../renders/preview/detail-r85-03-inner-array-from-above.jpg" width="100%" alt="Inneres Line-Array von oben"></a><br><sub>Inneres Line-Array von oben</sub></td><td colspan="3" align="center"><a href="../renders/detail-r85/11-pit-speakers.jpg"><img src="../renders/preview/detail-r85-11-pit-speakers.jpg" width="100%" alt="Lautsprecher im Bühnengraben"></a><br><sub>Lautsprecher im Bühnengraben</sub></td></tr>
+<tr><td colspan="2" align="center"><a href="../renders/detail-r85/19-tower-head-lights.jpg"><img src="../renders/preview/detail-r85-19-tower-head-lights.jpg" width="100%" alt="Leuchten auf dem PA-Turm"></a><br><sub>Leuchten auf dem PA-Turm</sub></td><td colspan="2" align="center"><a href="../renders/detail-r85/08-moving-head.jpg"><img src="../renders/preview/detail-r85-08-moving-head.jpg" width="100%" alt="Moving Head"></a><br><sub>Moving Head</sub></td><td colspan="2" align="center"><a href="../renders/detail-r85/10-arch-light.jpg"><img src="../renders/preview/detail-r85-10-arch-light.jpg" width="100%" alt="Leuchte am Bogen"></a><br><sub>Leuchte am Bogen</sub></td></tr>
+</table>
+
+### Ausstattung im Gelände
+
+<table>
+<tr><td colspan="2" align="center"><a href="../renders/detail-r85/04-parasol-frame.jpg"><img src="../renders/preview/detail-r85-04-parasol-frame.jpg" width="100%" alt="Gestell des Sonnenschirms"></a><br><sub>Gestell des Sonnenschirms</sub></td><td colspan="2" align="center"><a href="../renders/detail-r85/13-broadcast-camera.jpg"><img src="../renders/preview/detail-r85-13-broadcast-camera.jpg" width="100%" alt="Kamera von der Bedienseite"></a><br><sub>Kamera von der Bedienseite</sub></td><td colspan="2" align="center"><a href="../renders/detail-r85/20-fountain-nozzles.jpg"><img src="../renders/preview/detail-r85-20-fountain-nozzles.jpg" width="100%" alt="Fontänendüsen"></a><br><sub>Fontänendüsen</sub></td></tr>
+</table>
+
+### Architekturdetails
+
+<table>
+<tr><td colspan="1" align="center"><a href="../renders/detail-r85/15-mast-crown.jpg"><img src="../renders/preview/detail-r85-15-mast-crown.jpg" width="100%" alt="Mastspitze"></a><br><sub>Mastspitze</sub></td><td colspan="1" align="center"><a href="../renders/detail/10-telescope.jpg"><img src="../renders/preview/detail-10-telescope.jpg" width="100%" alt="Teleskop"></a><br><sub>Teleskop</sub></td></tr>
+</table>
+
+### Skulpturen und Ornamente
 
 <table>
 <tr><td colspan="2" align="center"><a href="../renders/detail/01-cupola-guardian.jpg"><img src="../renders/preview/detail-01-cupola-guardian.jpg" width="100%" alt="Wächterskulptur"></a><br><sub>Wächterskulptur</sub></td><td colspan="2" align="center"><a href="../renders/detail/06-zodiac-ring.jpg"><img src="../renders/preview/detail-06-zodiac-ring.jpg" width="100%" alt="Tierkreis-Inschrift"></a><br><sub>Tierkreis-Inschrift</sub></td><td colspan="2" align="center"><a href="../renders/detail/07-orrery.jpg"><img src="../renders/preview/detail-07-orrery.jpg" width="100%" alt="Planetenmodell"></a><br><sub>Planetenmodell</sub></td></tr>
-<tr><td colspan="2" align="center"><a href="../renders/detail/08-booth-emblem.jpg"><img src="../renders/preview/detail-08-booth-emblem.jpg" width="100%" alt="Emblem am DJ-Pult"></a><br><sub>Emblem am DJ-Pult</sub></td><td colspan="2" align="center"><a href="../renders/detail/10-telescope.jpg"><img src="../renders/preview/detail-10-telescope.jpg" width="100%" alt="Teleskop"></a><br><sub>Teleskop</sub></td><td colspan="2" align="center"><a href="../renders/detail/05-arcade-bust.jpg"><img src="../renders/preview/detail-05-arcade-bust.jpg" width="100%" alt="Wächter der Arkade"></a><br><sub>Wächter der Arkade</sub></td></tr>
+<tr><td colspan="3" align="center"><a href="../renders/detail/08-booth-emblem.jpg"><img src="../renders/preview/detail-08-booth-emblem.jpg" width="100%" alt="Emblem am DJ-Pult"></a><br><sub>Emblem am DJ-Pult</sub></td><td colspan="3" align="center"><a href="../renders/detail/05-arcade-bust.jpg"><img src="../renders/preview/detail-05-arcade-bust.jpg" width="100%" alt="Wächter der Arkade"></a><br><sub>Wächter der Arkade</sub></td></tr>
 </table>
 
 ### Bodenlogo
@@ -57,7 +84,7 @@ Ein Klick auf ein Bild öffnet es in voller Größe.
 <tr><td colspan="1" align="center"><a href="../renders/floor-logo/01-floor-logo-stage.jpg"><img src="../renders/preview/floor-logo-01-floor-logo-stage.jpg" width="100%" alt="Bodenlogo bei tief stehender Sonne"></a><br><sub>Bodenlogo bei tief stehender Sonne</sub></td><td colspan="1" align="center"><a href="../renders/floor-logo/03-floor-logo-dusk.jpg"><img src="../renders/preview/floor-logo-03-floor-logo-dusk.jpg" width="100%" alt="Bodenlogo in der Dämmerung"></a><br><sub>Bodenlogo in der Dämmerung</sub></td></tr>
 </table>
 
-<sub>Die Übersichts- und Detailbilder sowie „Bühne in der Dämmerung“ stammen aus dem Stand R84, alle anderen aus R85.</sub>
+<sub>Die Übersichtsbilder, „Bühne in der Dämmerung“ und „Skulpturen und Ornamente“ stammen aus dem Stand R84, alle anderen aus R85.</sub>
 
 ## Technische Daten
 
@@ -156,20 +183,41 @@ Die Motive 01–11 nutzen Szene 04, Bild 85, die Motive 12–15 Szene 05, Bild 1
 - Sonnenrichtung, Sonnenstärke und Dunst wurden nur für diese Bilder gesetzt. **Sie sind weder im Modell noch in der Kameradatei gespeichert.**
 - Gerendert als 16-Bit-PNG, danach mit Split-Toning, Halation, Vignette und Filmkorn bearbeitet. Im Repository liegen JPEGs (Qualität 93, 4:4:4).
 
+### Detailkameras
+
+Die 11 Kameras liegen in [`detail-cameras-r85.blend`](../cameras/detail-cameras-r85.blend). Alle Bilder nutzen Szene 04, Bild 85, 3000 × 2000, maximal 128 Samples, adaptiver Schwellwert 0,02 und Bokeh-Verhältnis 1,2. Die Sonne entspricht der Datei. Dunst mit Dichte 0,0004 wurde nur zum Rendern ergänzt und ist nicht gespeichert.
+
+| # | Motiv | Brennweite | Blende | Fokusabstand | Position x / y / z (m) | Belichtung (EV) |
+|---:|---|---:|---:|---:|---|---:|
+| 03 | [Inneres Line-Array von oben](../renders/detail-r85/03-inner-array-from-above.jpg) | 38 mm | f/1,6 | 9,5 m | -8,2 / -19,2 / 26,6 | 0,95 |
+| 04 | [Gestell des Sonnenschirms](../renders/detail-r85/04-parasol-frame.jpg) | 18 mm | f/3,5 | 2,3 m | 17,45 / -43,25 / 1,1 | 1,00 |
+| 06 | [Mischpult von oben](../renders/detail-r85/06-mixer-top-down.jpg) | 35 mm | f/3,5 | 1,0 m | 0 / -14,25 / 4,55 | 0,90 |
+| 07 | [Scheinwerfer am DJ-Pult](../renders/detail-r85/07-booth-key-light.jpg) | 60 mm | f/2,8 | 2,0 m | -2,6 / -17,9 / 3,4 | 0,90 |
+| 08 | [Moving Head](../renders/detail-r85/08-moving-head.jpg) | 48 mm | f/2,0 | 2,3 m | -8,3 / -45,6 / 1,75 | 0,65 |
+| 10 | [Leuchte am Bogen](../renders/detail-r85/10-arch-light.jpg) | 55 mm | f/2,8 | 2,1 m | 12,4 / -5,4 / 5,1 | 0,85 |
+| 11 | [Lautsprecher im Bühnengraben](../renders/detail-r85/11-pit-speakers.jpg) | 40 mm | f/2,0 | 3,5 m | -4,6 / -26,4 / 0,9 | 0,65 |
+| 13 | [Kamera von der Bedienseite](../renders/detail-r85/13-broadcast-camera.jpg) | 42 mm | f/2,0 | 2,0 m | -5 / -51,2 / 2,55 | 0,60 |
+| 15 | [Mastspitze](../renders/detail-r85/15-mast-crown.jpg) | 26 mm | f/2,0 | 6,8 m | 3,6 / -2,4 / 55,5 | 0,60 |
+| 19 | [Leuchten auf dem PA-Turm](../renders/detail-r85/19-tower-head-lights.jpg) | 44 mm | f/2,0 | 5,0 m | -28,4 / -21,2 / 23,6 | 0,95 |
+| 20 | [Fontänendüsen](../renders/detail-r85/20-fountain-nozzles.jpg) | 50 mm | f/2,0 | 2,7 m | -3,5 / -46,3 / 1,55 | 0,60 |
+
 ## Verzeichnisse
 
 ```text
 .
 ├── cameras/
-│   └── cinema-cameras-r85.blend    15 Kinokameras
+│   ├── cinema-cameras-r85.blend    15 Kinokameras
+│   └── detail-cameras-r85.blend    11 Detailkameras
 ├── docs/                           README in weiteren Sprachen
 ├── renders/
 │   ├── cinema/                     15 Kinobilder (R85)
 │   ├── detail/                     20 Detail- und Übersichtsbilder (R84)
+│   ├── detail-r85/                 11 Nahaufnahmen (R85)
 │   ├── floor-logo/                 3 Bilder des Bodenlogos (R85)
 │   └── preview/                    Vorschaubilder für die README
 ├── scripts/
 │   └── join-model.ps1              fügt die Modellteile zusammen und prüft sie
+├── LICENSE.md                      Lizenz für persönliches Lernen
 └── SHA256SUMS.txt
 ```
 
@@ -223,10 +271,13 @@ CO2 und Pyrotechnik nutzen einen Mantaflow-Cache von etwa 22,7 GB, der nicht im 
 | `co2-right-v17-persistent` | 160 |
 | `pyro-ascent-v17-complete-burn` | 192 |
 
-## Urheberrecht
+## Lizenz und Urheberrecht
 
-© 2026 Vertex Studio. Alle Rechte vorbehalten. Vervielfältigung, Weitergabe und kommerzielle Nutzung nur mit schriftlicher Genehmigung.
+© 2026 Vertex Studio. Alle Rechte vorbehalten. **Dieses Projekt ist nur für das persönliche Lernen lizenziert.** Die vollständigen Bedingungen stehen in [LICENSE.md](../LICENSE.md) (Englisch und Chinesisch).
 
-- Name und Logos von Tomorrowland gehören den jeweiligen Rechteinhabern.
+- **Kommerzielle Nutzung** erfordert die schriftliche Zustimmung sowohl der zuständigen Rechteinhaber von Tomorrowland als auch von Vertex Studio. Die Zustimmung nur einer Seite genügt nicht.
+- **Die Weitergabe** des Modells, der Bilder oder veränderter Fassungen erfordert die schriftliche Zustimmung von Vertex Studio.
+- **Kontakt für Lizenzanfragen**: [Support@VertexStudio.au](mailto:Support@VertexStudio.au)
+- Name, Logos und Bühnendesign von Tomorrowland gehören den jeweiligen Rechteinhabern. Diese Lizenz räumt daran keine Rechte ein.
 - Einige Texturen und HDRIs stammen von [Poly Haven](https://polyhaven.com) (CC0).
 - Die im Modell eingebetteten Referenzfotos dienen nur dem Vergleich. Das Urheberrecht liegt bei den jeweiligen Autoren.

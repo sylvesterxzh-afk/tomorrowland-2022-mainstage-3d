@@ -1,10 +1,12 @@
 # Tomorrowland 2022 Mainstage
 
-[简体中文](../README.md) · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · [Deutsch](README.de.md) · **Español** · [日本語](README.ja.md)
+[English](../README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [Deutsch](README.de.md) · **Español** · [日本語](README.ja.md)
 
 <a href="../renders/cinema/01-golden-hour-hero.jpg"><img src="../renders/preview/cinema-01-golden-hour-hero.jpg" width="100%" alt="Escenario a contraluz"></a>
 
 Una escena completa de Blender del escenario principal de Tomorrowland 2022, creada por Vertex Studio ([VertexStudio.au](https://vertexstudio.au)). El mástil central, las alas, las arcadas, los observatorios, la cabina de DJ y todo el recinto están en un solo archivo, con iluminación de día, de atardecer, de espectáculo al anochecer y nocturna. La versión actual es **R85**.
+
+> Solo para aprendizaje personal. El uso comercial requiere el consentimiento por escrito de los titulares de Tomorrowland y de Vertex Studio. Consulta la [licencia](../LICENSE.md).
 
 ## Lo más destacado
 
@@ -12,7 +14,7 @@ Una escena completa de Blender del escenario principal de Tomorrowland 2022, cre
 - **Cinco iluminaciones**: día, hora dorada, noche, atardecer y espectáculo al anochecer. Cada escena de espectáculo tiene 1.161 luces además del sol.
 - **Línea de tiempo del espectáculo**: la escena nocturna dura 3.793 fotogramas a 24 fps, unos 2 min 38 s.
 - **Cámaras de cine**: 15 cámaras con enfoque y profundidad de campo, en un archivo aparte que se puede anexar.
-- **Detalle en primer plano**: las esculturas de los guardianes, las inscripciones del zodiaco, el planetario mecánico y el telescopio están modelados para verse de cerca.
+- **Detalle en primer plano**: el equipo de DJ, los herrajes de los line arrays, la estructura de las sombrillas, los focos y las esculturas de los guardianes están modelados para verse de cerca.
 
 ## Galería
 
@@ -43,11 +45,36 @@ Haz clic en una imagen para verla a tamaño completo.
 <tr><td colspan="1" align="center"><a href="../renders/cinema/14-dusk-arcade.jpg"><img src="../renders/preview/cinema-14-dusk-arcade.jpg" width="100%" alt="Arcada al anochecer"></a><br><sub>Arcada al anochecer</sub></td><td colspan="1" align="center"><a href="../renders/cinema/15-dusk-stage-side.jpg"><img src="../renders/preview/cinema-15-dusk-stage-side.jpg" width="100%" alt="Lateral del escenario al anochecer"></a><br><sub>Lateral del escenario al anochecer</sub></td></tr>
 </table>
 
-### Detalles
+### Cabina de DJ
+
+<table>
+<tr><td colspan="1" align="center"><a href="../renders/detail-r85/06-mixer-top-down.jpg"><img src="../renders/preview/detail-r85-06-mixer-top-down.jpg" width="100%" alt="Mezclador desde arriba"></a><br><sub>Mezclador desde arriba</sub></td><td colspan="1" align="center"><a href="../renders/detail-r85/07-booth-key-light.jpg"><img src="../renders/preview/detail-r85-07-booth-key-light.jpg" width="100%" alt="Foco de la cabina de DJ"></a><br><sub>Foco de la cabina de DJ</sub></td></tr>
+</table>
+
+### Sonido e iluminación
+
+<table>
+<tr><td colspan="3" align="center"><a href="../renders/detail-r85/03-inner-array-from-above.jpg"><img src="../renders/preview/detail-r85-03-inner-array-from-above.jpg" width="100%" alt="Line array interior desde arriba"></a><br><sub>Line array interior desde arriba</sub></td><td colspan="3" align="center"><a href="../renders/detail-r85/11-pit-speakers.jpg"><img src="../renders/preview/detail-r85-11-pit-speakers.jpg" width="100%" alt="Altavoces del foso"></a><br><sub>Altavoces del foso</sub></td></tr>
+<tr><td colspan="2" align="center"><a href="../renders/detail-r85/19-tower-head-lights.jpg"><img src="../renders/preview/detail-r85-19-tower-head-lights.jpg" width="100%" alt="Focos en la torre de sonido"></a><br><sub>Focos en la torre de sonido</sub></td><td colspan="2" align="center"><a href="../renders/detail-r85/08-moving-head.jpg"><img src="../renders/preview/detail-r85-08-moving-head.jpg" width="100%" alt="Cabeza móvil"></a><br><sub>Cabeza móvil</sub></td><td colspan="2" align="center"><a href="../renders/detail-r85/10-arch-light.jpg"><img src="../renders/preview/detail-r85-10-arch-light.jpg" width="100%" alt="Foco del arco"></a><br><sub>Foco del arco</sub></td></tr>
+</table>
+
+### Equipamiento del recinto
+
+<table>
+<tr><td colspan="2" align="center"><a href="../renders/detail-r85/04-parasol-frame.jpg"><img src="../renders/preview/detail-r85-04-parasol-frame.jpg" width="100%" alt="Estructura de la sombrilla"></a><br><sub>Estructura de la sombrilla</sub></td><td colspan="2" align="center"><a href="../renders/detail-r85/13-broadcast-camera.jpg"><img src="../renders/preview/detail-r85-13-broadcast-camera.jpg" width="100%" alt="Cámara, lado del operador"></a><br><sub>Cámara, lado del operador</sub></td><td colspan="2" align="center"><a href="../renders/detail-r85/20-fountain-nozzles.jpg"><img src="../renders/preview/detail-r85-20-fountain-nozzles.jpg" width="100%" alt="Boquillas de la fuente"></a><br><sub>Boquillas de la fuente</sub></td></tr>
+</table>
+
+### Detalles arquitectónicos
+
+<table>
+<tr><td colspan="1" align="center"><a href="../renders/detail-r85/15-mast-crown.jpg"><img src="../renders/preview/detail-r85-15-mast-crown.jpg" width="100%" alt="Remate del mástil"></a><br><sub>Remate del mástil</sub></td><td colspan="1" align="center"><a href="../renders/detail/10-telescope.jpg"><img src="../renders/preview/detail-10-telescope.jpg" width="100%" alt="Telescopio"></a><br><sub>Telescopio</sub></td></tr>
+</table>
+
+### Esculturas y ornamentos
 
 <table>
 <tr><td colspan="2" align="center"><a href="../renders/detail/01-cupola-guardian.jpg"><img src="../renders/preview/detail-01-cupola-guardian.jpg" width="100%" alt="Escultura del guardián"></a><br><sub>Escultura del guardián</sub></td><td colspan="2" align="center"><a href="../renders/detail/06-zodiac-ring.jpg"><img src="../renders/preview/detail-06-zodiac-ring.jpg" width="100%" alt="Inscripción del zodiaco"></a><br><sub>Inscripción del zodiaco</sub></td><td colspan="2" align="center"><a href="../renders/detail/07-orrery.jpg"><img src="../renders/preview/detail-07-orrery.jpg" width="100%" alt="Planetario mecánico"></a><br><sub>Planetario mecánico</sub></td></tr>
-<tr><td colspan="2" align="center"><a href="../renders/detail/08-booth-emblem.jpg"><img src="../renders/preview/detail-08-booth-emblem.jpg" width="100%" alt="Emblema de la cabina"></a><br><sub>Emblema de la cabina</sub></td><td colspan="2" align="center"><a href="../renders/detail/10-telescope.jpg"><img src="../renders/preview/detail-10-telescope.jpg" width="100%" alt="Telescopio"></a><br><sub>Telescopio</sub></td><td colspan="2" align="center"><a href="../renders/detail/05-arcade-bust.jpg"><img src="../renders/preview/detail-05-arcade-bust.jpg" width="100%" alt="Guardián de la arcada"></a><br><sub>Guardián de la arcada</sub></td></tr>
+<tr><td colspan="3" align="center"><a href="../renders/detail/08-booth-emblem.jpg"><img src="../renders/preview/detail-08-booth-emblem.jpg" width="100%" alt="Emblema de la cabina"></a><br><sub>Emblema de la cabina</sub></td><td colspan="3" align="center"><a href="../renders/detail/05-arcade-bust.jpg"><img src="../renders/preview/detail-05-arcade-bust.jpg" width="100%" alt="Guardián de la arcada"></a><br><sub>Guardián de la arcada</sub></td></tr>
 </table>
 
 ### Logotipo en el suelo
@@ -57,7 +84,7 @@ Haz clic en una imagen para verla a tamaño completo.
 <tr><td colspan="1" align="center"><a href="../renders/floor-logo/01-floor-logo-stage.jpg"><img src="../renders/preview/floor-logo-01-floor-logo-stage.jpg" width="100%" alt="Logotipo al atardecer"></a><br><sub>Logotipo al atardecer</sub></td><td colspan="1" align="center"><a href="../renders/floor-logo/03-floor-logo-dusk.jpg"><img src="../renders/preview/floor-logo-03-floor-logo-dusk.jpg" width="100%" alt="Logotipo al anochecer"></a><br><sub>Logotipo al anochecer</sub></td></tr>
 </table>
 
-<sub>Las vistas generales, los detalles y «Escenario al anochecer» se renderizaron en la fase R84; el resto, con R85.</sub>
+<sub>Las vistas generales, «Escenario al anochecer» y «Esculturas y ornamentos» se renderizaron en la fase R84; el resto, con R85.</sub>
 
 ## Especificaciones técnicas
 
@@ -156,20 +183,41 @@ Los planos 01–11 usan la escena 04 en el fotograma 85 y los planos 12–15 la 
 - La dirección e intensidad del sol y la neblina se ajustaron solo para estos renders. **No están guardadas ni en el modelo ni en el archivo de cámaras.**
 - Renderizado en PNG de 16 bits y acabado con tonos divididos, halación, viñeta y grano de película. En el repositorio hay JPEG (calidad 93, 4:4:4).
 
+### Cámaras de detalle
+
+Las 11 cámaras están en [`detail-cameras-r85.blend`](../cameras/detail-cameras-r85.blend). Todos los planos usan la escena 04 en el fotograma 85, 3000 × 2000, hasta 128 muestras, umbral adaptativo 0,02 y relación de bokeh 1,2. El sol es el del archivo. Para el render se añadió neblina con densidad 0,0004, que no está guardada.
+
+| # | Plano | Focal | Apertura | Distancia de enfoque | Posición x / y / z (m) | Exposición (EV) |
+|---:|---|---:|---:|---:|---|---:|
+| 03 | [Line array interior desde arriba](../renders/detail-r85/03-inner-array-from-above.jpg) | 38 mm | f/1,6 | 9,5 m | -8,2 / -19,2 / 26,6 | 0,95 |
+| 04 | [Estructura de la sombrilla](../renders/detail-r85/04-parasol-frame.jpg) | 18 mm | f/3,5 | 2,3 m | 17,45 / -43,25 / 1,1 | 1,00 |
+| 06 | [Mezclador desde arriba](../renders/detail-r85/06-mixer-top-down.jpg) | 35 mm | f/3,5 | 1,0 m | 0 / -14,25 / 4,55 | 0,90 |
+| 07 | [Foco de la cabina de DJ](../renders/detail-r85/07-booth-key-light.jpg) | 60 mm | f/2,8 | 2,0 m | -2,6 / -17,9 / 3,4 | 0,90 |
+| 08 | [Cabeza móvil](../renders/detail-r85/08-moving-head.jpg) | 48 mm | f/2,0 | 2,3 m | -8,3 / -45,6 / 1,75 | 0,65 |
+| 10 | [Foco del arco](../renders/detail-r85/10-arch-light.jpg) | 55 mm | f/2,8 | 2,1 m | 12,4 / -5,4 / 5,1 | 0,85 |
+| 11 | [Altavoces del foso](../renders/detail-r85/11-pit-speakers.jpg) | 40 mm | f/2,0 | 3,5 m | -4,6 / -26,4 / 0,9 | 0,65 |
+| 13 | [Cámara, lado del operador](../renders/detail-r85/13-broadcast-camera.jpg) | 42 mm | f/2,0 | 2,0 m | -5 / -51,2 / 2,55 | 0,60 |
+| 15 | [Remate del mástil](../renders/detail-r85/15-mast-crown.jpg) | 26 mm | f/2,0 | 6,8 m | 3,6 / -2,4 / 55,5 | 0,60 |
+| 19 | [Focos en la torre de sonido](../renders/detail-r85/19-tower-head-lights.jpg) | 44 mm | f/2,0 | 5,0 m | -28,4 / -21,2 / 23,6 | 0,95 |
+| 20 | [Boquillas de la fuente](../renders/detail-r85/20-fountain-nozzles.jpg) | 50 mm | f/2,0 | 2,7 m | -3,5 / -46,3 / 1,55 | 0,60 |
+
 ## Estructura
 
 ```text
 .
 ├── cameras/
-│   └── cinema-cameras-r85.blend    15 cámaras de cine
+│   ├── cinema-cameras-r85.blend    15 cámaras de cine
+│   └── detail-cameras-r85.blend    11 cámaras de detalle
 ├── docs/                           README en otros idiomas
 ├── renders/
 │   ├── cinema/                     15 renders de cine (R85)
 │   ├── detail/                     20 renders de detalle y vistas (R84)
+│   ├── detail-r85/                 11 primeros planos (R85)
 │   ├── floor-logo/                 3 renders del logotipo (R85)
 │   └── preview/                    vistas previas del README
 ├── scripts/
 │   └── join-model.ps1              une las partes del modelo y las verifica
+├── LICENSE.md                      licencia de aprendizaje personal
 └── SHA256SUMS.txt
 ```
 
@@ -223,10 +271,13 @@ El CO2 y la pirotecnia usan una caché de Mantaflow de unos 22,7 GB que no está
 | `co2-right-v17-persistent` | 160 |
 | `pyro-ascent-v17-complete-burn` | 192 |
 
-## Derechos de autor
+## Licencia y derechos de autor
 
-© 2026 Vertex Studio. Todos los derechos reservados. Prohibida la copia, distribución o uso comercial sin permiso por escrito.
+© 2026 Vertex Studio. Todos los derechos reservados. **Este proyecto solo se licencia para el aprendizaje personal.** Las condiciones completas están en [LICENSE.md](../LICENSE.md) (en inglés y chino).
 
-- El nombre y los logotipos de Tomorrowland pertenecen a sus respectivos titulares.
+- **El uso comercial** requiere el consentimiento por escrito tanto de los titulares de los derechos de Tomorrowland como de Vertex Studio. No basta con el de una sola parte.
+- **La redistribución** del modelo, los renders o versiones modificadas requiere el consentimiento por escrito de Vertex Studio.
+- **Contacto para licencias**: [Support@VertexStudio.au](mailto:Support@VertexStudio.au)
+- El nombre, los logotipos y el diseño del escenario de Tomorrowland pertenecen a sus respectivos titulares. Esta licencia no concede derechos sobre ellos.
 - Algunas texturas e imágenes HDRI proceden de [Poly Haven](https://polyhaven.com) (CC0).
 - Las fotos de referencia incluidas en el modelo son solo para comparar y pertenecen a sus autores.

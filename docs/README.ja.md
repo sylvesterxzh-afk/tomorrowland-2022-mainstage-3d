@@ -1,10 +1,12 @@
 # Tomorrowland 2022 Mainstage
 
-[简体中文](../README.md) · [繁體中文](README.zh-Hant.md) · [English](README.en.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **日本語**
+[English](../README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **日本語**
 
 <a href="../renders/cinema/01-golden-hour-hero.jpg"><img src="../renders/preview/cinema-01-golden-hour-hero.jpg" width="100%" alt="逆光のステージ"></a>
 
 Tomorrowland 2022 メインステージの全体を再現した Blender シーンです。制作は Vertex Studio（[VertexStudio.au](https://vertexstudio.au)）。中央のマスト、両翼、アーケード、天文台、DJ ブース、会場の地面までを 1 つのファイルに収め、昼、夕日、夕暮れのショー、夜の照明を切り替えられます。現在のバージョンは **R85** です。
+
+> 個人の学習目的に限り利用できます。商用利用には Tomorrowland の権利者と Vertex Studio 双方の書面による同意が必要です。[ライセンス](../LICENSE.md)をご覧ください。
 
 ## 見どころ
 
@@ -12,7 +14,7 @@ Tomorrowland 2022 メインステージの全体を再現した Blender シー�
 - **5 種類の照明**：昼、ゴールデンアワー、夜、夕日、夕暮れのショー。ショーの各シーンには太陽のほかに 1,161 灯のライトがあります。
 - **ショーのタイムライン**：夜のシーンは 24 fps で 3,793 フレーム、約 2 分 38 秒。
 - **シネマカメラ**：ピントと被写界深度を設定した 15 台のカメラを、アペンド用の別ファイルに保存。
-- **近景のディテール**：守護者の彫像、黄道十二宮の銘文、オーラリー、望遠鏡は寄りのカットにも対応。
+- **近景のディテール**：DJ 機材、ラインアレイの吊り金具、パラソルの骨組み、ステージの灯具、守護者の彫像は寄りのカットにも対応。
 
 ## ギャラリー
 
@@ -43,11 +45,36 @@ Tomorrowland 2022 メインステージの全体を再現した Blender シー�
 <tr><td colspan="1" align="center"><a href="../renders/cinema/14-dusk-arcade.jpg"><img src="../renders/preview/cinema-14-dusk-arcade.jpg" width="100%" alt="夕暮れのアーケード"></a><br><sub>夕暮れのアーケード</sub></td><td colspan="1" align="center"><a href="../renders/cinema/15-dusk-stage-side.jpg"><img src="../renders/preview/cinema-15-dusk-stage-side.jpg" width="100%" alt="夕暮れのステージ脇"></a><br><sub>夕暮れのステージ脇</sub></td></tr>
 </table>
 
-### ディテール
+### DJ ブース
+
+<table>
+<tr><td colspan="1" align="center"><a href="../renders/detail-r85/06-mixer-top-down.jpg"><img src="../renders/preview/detail-r85-06-mixer-top-down.jpg" width="100%" alt="ミキサーの俯瞰"></a><br><sub>ミキサーの俯瞰</sub></td><td colspan="1" align="center"><a href="../renders/detail-r85/07-booth-key-light.jpg"><img src="../renders/preview/detail-r85-07-booth-key-light.jpg" width="100%" alt="DJ ブースのトラスライト"></a><br><sub>DJ ブースのトラスライト</sub></td></tr>
+</table>
+
+### 音響と照明
+
+<table>
+<tr><td colspan="3" align="center"><a href="../renders/detail-r85/03-inner-array-from-above.jpg"><img src="../renders/preview/detail-r85-03-inner-array-from-above.jpg" width="100%" alt="内側ラインアレイの俯瞰"></a><br><sub>内側ラインアレイの俯瞰</sub></td><td colspan="3" align="center"><a href="../renders/detail-r85/11-pit-speakers.jpg"><img src="../renders/preview/detail-r85-11-pit-speakers.jpg" width="100%" alt="ステージ前のスピーカー"></a><br><sub>ステージ前のスピーカー</sub></td></tr>
+<tr><td colspan="2" align="center"><a href="../renders/detail-r85/19-tower-head-lights.jpg"><img src="../renders/preview/detail-r85-19-tower-head-lights.jpg" width="100%" alt="PA タワー上の灯具"></a><br><sub>PA タワー上の灯具</sub></td><td colspan="2" align="center"><a href="../renders/detail-r85/08-moving-head.jpg"><img src="../renders/preview/detail-r85-08-moving-head.jpg" width="100%" alt="ムービングヘッド"></a><br><sub>ムービングヘッド</sub></td><td colspan="2" align="center"><a href="../renders/detail-r85/10-arch-light.jpg"><img src="../renders/preview/detail-r85-10-arch-light.jpg" width="100%" alt="アーチの灯具"></a><br><sub>アーチの灯具</sub></td></tr>
+</table>
+
+### 会場の設備
+
+<table>
+<tr><td colspan="2" align="center"><a href="../renders/detail-r85/04-parasol-frame.jpg"><img src="../renders/preview/detail-r85-04-parasol-frame.jpg" width="100%" alt="パラソルの骨組み"></a><br><sub>パラソルの骨組み</sub></td><td colspan="2" align="center"><a href="../renders/detail-r85/13-broadcast-camera.jpg"><img src="../renders/preview/detail-r85-13-broadcast-camera.jpg" width="100%" alt="カメラの操作側"></a><br><sub>カメラの操作側</sub></td><td colspan="2" align="center"><a href="../renders/detail-r85/20-fountain-nozzles.jpg"><img src="../renders/preview/detail-r85-20-fountain-nozzles.jpg" width="100%" alt="噴水のノズル"></a><br><sub>噴水のノズル</sub></td></tr>
+</table>
+
+### 建築のディテール
+
+<table>
+<tr><td colspan="1" align="center"><a href="../renders/detail-r85/15-mast-crown.jpg"><img src="../renders/preview/detail-r85-15-mast-crown.jpg" width="100%" alt="マスト頂部の羽飾り"></a><br><sub>マスト頂部の羽飾り</sub></td><td colspan="1" align="center"><a href="../renders/detail/10-telescope.jpg"><img src="../renders/preview/detail-10-telescope.jpg" width="100%" alt="望遠鏡"></a><br><sub>望遠鏡</sub></td></tr>
+</table>
+
+### 彫像と装飾
 
 <table>
 <tr><td colspan="2" align="center"><a href="../renders/detail/01-cupola-guardian.jpg"><img src="../renders/preview/detail-01-cupola-guardian.jpg" width="100%" alt="守護者の彫像"></a><br><sub>守護者の彫像</sub></td><td colspan="2" align="center"><a href="../renders/detail/06-zodiac-ring.jpg"><img src="../renders/preview/detail-06-zodiac-ring.jpg" width="100%" alt="黄道十二宮の銘文"></a><br><sub>黄道十二宮の銘文</sub></td><td colspan="2" align="center"><a href="../renders/detail/07-orrery.jpg"><img src="../renders/preview/detail-07-orrery.jpg" width="100%" alt="オーラリー"></a><br><sub>オーラリー</sub></td></tr>
-<tr><td colspan="2" align="center"><a href="../renders/detail/08-booth-emblem.jpg"><img src="../renders/preview/detail-08-booth-emblem.jpg" width="100%" alt="ブースのエンブレム"></a><br><sub>ブースのエンブレム</sub></td><td colspan="2" align="center"><a href="../renders/detail/10-telescope.jpg"><img src="../renders/preview/detail-10-telescope.jpg" width="100%" alt="望遠鏡"></a><br><sub>望遠鏡</sub></td><td colspan="2" align="center"><a href="../renders/detail/05-arcade-bust.jpg"><img src="../renders/preview/detail-05-arcade-bust.jpg" width="100%" alt="アーケードの守護者"></a><br><sub>アーケードの守護者</sub></td></tr>
+<tr><td colspan="3" align="center"><a href="../renders/detail/08-booth-emblem.jpg"><img src="../renders/preview/detail-08-booth-emblem.jpg" width="100%" alt="ブースのエンブレム"></a><br><sub>ブースのエンブレム</sub></td><td colspan="3" align="center"><a href="../renders/detail/05-arcade-bust.jpg"><img src="../renders/preview/detail-05-arcade-bust.jpg" width="100%" alt="アーケードの守護者"></a><br><sub>アーケードの守護者</sub></td></tr>
 </table>
 
 ### フロアロゴ
@@ -57,7 +84,7 @@ Tomorrowland 2022 メインステージの全体を再現した Blender シー�
 <tr><td colspan="1" align="center"><a href="../renders/floor-logo/01-floor-logo-stage.jpg"><img src="../renders/preview/floor-logo-01-floor-logo-stage.jpg" width="100%" alt="夕日のフロアロゴ"></a><br><sub>夕日のフロアロゴ</sub></td><td colspan="1" align="center"><a href="../renders/floor-logo/03-floor-logo-dusk.jpg"><img src="../renders/preview/floor-logo-03-floor-logo-dusk.jpg" width="100%" alt="夕暮れのフロアロゴ"></a><br><sub>夕暮れのフロアロゴ</sub></td></tr>
 </table>
 
-<sub>全景、ディテール、「夕暮れのステージ」は R84 段階、それ以外は R85 のレンダリングです。</sub>
+<sub>全景、「夕暮れのステージ」、「彫像と装飾」は R84 段階、それ以外は R85 のレンダリングです。</sub>
 
 ## 技術仕様
 
@@ -156,20 +183,41 @@ Tomorrowland 2022 メインステージの全体を再現した Blender シー�
 - 太陽の方位・強さとヘイズはレンダリング時だけの設定です。**モデルにもカメラファイルにも保存されていません。**
 - 16-bit PNG で出力後、スプリットトーン、ハレーション、ビネット、フィルム粒子で仕上げています。リポジトリには JPEG（品質 93、4:4:4）を収録。
 
+### ディテールカメラ
+
+11 台のカメラは [`detail-cameras-r85.blend`](../cameras/detail-cameras-r85.blend) にあります。すべてシーン 04 のフレーム 85、3000 × 2000、最大 128 サンプル、適応しきい値 0.02、ボケ比率 1.2 です。太陽はファイルの既定値で、レンダリング時に密度 0.0004 のヘイズを追加しています（未保存）。
+
+| # | カット | 焦点距離 | 絞り | ピント距離 | 位置 x / y / z (m) | 露出 (EV) |
+|---:|---|---:|---:|---:|---|---:|
+| 03 | [内側ラインアレイの俯瞰](../renders/detail-r85/03-inner-array-from-above.jpg) | 38 mm | f/1.6 | 9.5 m | -8.2 / -19.2 / 26.6 | 0.95 |
+| 04 | [パラソルの骨組み](../renders/detail-r85/04-parasol-frame.jpg) | 18 mm | f/3.5 | 2.3 m | 17.45 / -43.25 / 1.1 | 1.00 |
+| 06 | [ミキサーの俯瞰](../renders/detail-r85/06-mixer-top-down.jpg) | 35 mm | f/3.5 | 1.0 m | 0 / -14.25 / 4.55 | 0.90 |
+| 07 | [DJ ブースのトラスライト](../renders/detail-r85/07-booth-key-light.jpg) | 60 mm | f/2.8 | 2.0 m | -2.6 / -17.9 / 3.4 | 0.90 |
+| 08 | [ムービングヘッド](../renders/detail-r85/08-moving-head.jpg) | 48 mm | f/2.0 | 2.3 m | -8.3 / -45.6 / 1.75 | 0.65 |
+| 10 | [アーチの灯具](../renders/detail-r85/10-arch-light.jpg) | 55 mm | f/2.8 | 2.1 m | 12.4 / -5.4 / 5.1 | 0.85 |
+| 11 | [ステージ前のスピーカー](../renders/detail-r85/11-pit-speakers.jpg) | 40 mm | f/2.0 | 3.5 m | -4.6 / -26.4 / 0.9 | 0.65 |
+| 13 | [カメラの操作側](../renders/detail-r85/13-broadcast-camera.jpg) | 42 mm | f/2.0 | 2.0 m | -5 / -51.2 / 2.55 | 0.60 |
+| 15 | [マスト頂部の羽飾り](../renders/detail-r85/15-mast-crown.jpg) | 26 mm | f/2.0 | 6.8 m | 3.6 / -2.4 / 55.5 | 0.60 |
+| 19 | [PA タワー上の灯具](../renders/detail-r85/19-tower-head-lights.jpg) | 44 mm | f/2.0 | 5.0 m | -28.4 / -21.2 / 23.6 | 0.95 |
+| 20 | [噴水のノズル](../renders/detail-r85/20-fountain-nozzles.jpg) | 50 mm | f/2.0 | 2.7 m | -3.5 / -46.3 / 1.55 | 0.60 |
+
 ## ディレクトリ構成
 
 ```text
 .
 ├── cameras/
-│   └── cinema-cameras-r85.blend    シネマカメラ 15 台
+│   ├── cinema-cameras-r85.blend    シネマカメラ 15 台
+│   └── detail-cameras-r85.blend    ディテールカメラ 11 台
 ├── docs/                           他言語の README
 ├── renders/
 │   ├── cinema/                     シネマレンダー 15 枚（R85）
 │   ├── detail/                     ディテールと全景 20 枚（R84）
+│   ├── detail-r85/                 クローズアップ 11 枚（R85）
 │   ├── floor-logo/                 フロアロゴ 3 枚（R85）
 │   └── preview/                    README 用プレビュー
 ├── scripts/
 │   └── join-model.ps1              モデルの分割ファイルを結合して検証
+├── LICENSE.md                      個人学習ライセンス
 └── SHA256SUMS.txt
 ```
 
@@ -223,10 +271,13 @@ CO2 と花火は約 22.7 GB の Mantaflow キャッシュを使いますが、�
 | `co2-right-v17-persistent` | 160 |
 | `pyro-ascent-v17-complete-burn` | 192 |
 
-## 著作権
+## ライセンスと著作権
 
-© 2026 Vertex Studio. All rights reserved. 書面による許可なく複製、配布、商用利用することを禁じます。
+© 2026 Vertex Studio. All rights reserved. **本プロジェクトの利用は個人の学習目的に限ります。**全文は [LICENSE.md](../LICENSE.md)（英語・中国語）をご覧ください。
 
-- Tomorrowland の名称とロゴは、それぞれの権利者に帰属します。
+- **商用利用**には、Tomorrowland の権利者と Vertex Studio の両方から書面による同意が必要です。片方だけの同意では利用できません。
+- **再配布**：モデル、レンダー画像、およびその改変版を配布するには、Vertex Studio の書面による同意が必要です。
+- **ライセンスのお問い合わせ**：[Support@VertexStudio.au](mailto:Support@VertexStudio.au)
+- Tomorrowland の名称、ロゴ、ステージデザインは、それぞれの権利者に帰属します。本ライセンスはこれらの権利を許諾するものではありません。
 - 一部のテクスチャと HDRI は [Poly Haven](https://polyhaven.com)（CC0）のものです。
 - モデルにパックされた参考写真は比較用で、著作権はそれぞれの撮影者に帰属します。
