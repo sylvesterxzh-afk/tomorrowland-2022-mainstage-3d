@@ -4,16 +4,16 @@
 
 <a href="../renders/cinema/01-golden-hour-hero.jpg"><img src="../renders/preview/cinema-01-golden-hour-hero.jpg" width="100%" alt="逆光全景"></a>
 
-Tomorrowland 2022 主舞台的完整 Blender 場景，由 Vertex Studio 製作（[VertexStudio.au](https://vertexstudio.au)）。從主塔、雙翼、拱廊、天文臺到 DJ 臺和整片場地，都在同一個檔案裡，可以切換日間、日落、黃昏演出和夜間燈光。目前版本為 **R85**。
+Tomorrowland 2022 主舞台的完整 Blender 場景，由 Vertex Studio 製作（[VertexStudio.au](https://vertexstudio.au)）。從主塔、雙翼、拱廊、天文臺到 DJ 臺和整片場地，都在同一個檔案裡，可以切換五套燈光。目前版本為 **R85**。
 
 > 僅限個人學習使用。商業用途須同時取得 Tomorrowland 權利人和 Vertex Studio 的書面同意，見 [授權條款](../LICENSE.md)。
 
 ## 成果亮點
 
 - **完整舞臺**：46,471 個物件、1,937 種材質，三角面含重複引用超過 10 億。
-- **五套燈光**：日間、黃金時刻、夜間、日落、黃昏演出。每個演出場景除太陽外有 1,161 盞燈。
+- **五套燈光**：日間（01）、黃金時刻（02）、夜間（03）、日落（04）、黃昏演出（05）。02、03、05 是演出場景，除太陽外各有 1,161 盞燈。
 - **演出時間軸**：夜間場景共 3,793 影格，24 fps，約 2 分 38 秒。
-- **電影機位**：15 個帶對焦和景深的機位，另存成一個可附加的檔案。
+- **現成機位**：15 個電影機位和 11 個細節機位，都帶對焦和景深，存成兩個可附加的檔案。
 - **近景細節**：DJ 設備、線陣吊架、遮陽傘骨架、舞臺燈具和守護者雕塑，都可以拍特寫。
 
 ## 效果圖
@@ -84,7 +84,7 @@ Tomorrowland 2022 主舞台的完整 Blender 場景，由 Vertex Studio 製作�
 <tr><td colspan="1" align="center"><a href="../renders/floor-logo/01-floor-logo-stage.jpg"><img src="../renders/preview/floor-logo-01-floor-logo-stage.jpg" width="100%" alt="日落時的地板標誌"></a><br><sub>日落時的地板標誌</sub></td><td colspan="1" align="center"><a href="../renders/floor-logo/03-floor-logo-dusk.jpg"><img src="../renders/preview/floor-logo-03-floor-logo-dusk.jpg" width="100%" alt="黃昏時的地板標誌"></a><br><sub>黃昏時的地板標誌</sub></td></tr>
 </table>
 
-<sub>全景、「黃昏舞臺」和「雕塑與裝飾」是在 R84 階段算圖的，其餘為 R85。</sub>
+<sub>全景、「黃昏舞臺」、「望遠鏡」和「雕塑與裝飾」是在 R84 階段算圖的，其餘為 R85。</sub>
 
 ## 技術參數
 
@@ -109,13 +109,13 @@ Tomorrowland 2022 主舞台的完整 Blender 場景，由 Vertex Studio 製作�
 | 頂點（去重，修改器前） | 23,676,591 |
 | 面（去重，修改器前） | 26,246,933 |
 | 三角面（去重，修改器前） | 41,953,036 |
-| 三角面（日落場景，含重複引用） | 1,017,430,611 |
-| 三角面（黃昏場景，含重複引用） | 1,221,007,392 |
+| 三角面（場景 04 日落，含重複引用，修改器前） | 1,017,430,611 |
+| 三角面（場景 05 黃昏，含重複引用，修改器前） | 1,221,007,392 |
 | 材質 | 1,937 |
 | 燈光資料塊 | 2,333 |
 | 動作 | 8,339 |
 | 集合 | 359 |
-| 貼圖（全部打包，148 MB） | 59 |
+| 貼圖（全部打包，148 MiB） | 59 |
 
 主要修改器：Bevel 4,847、Weighted Normal 4,064、Fluid 636、Subdivision 504、Displace 504。
 
@@ -185,18 +185,18 @@ Tomorrowland 2022 主舞台的完整 Blender 場景，由 Vertex Studio 製作�
 
 ### 細節機位
 
-11 個機位儲存在 [`detail-cameras-r85.blend`](../cameras/detail-cameras-r85.blend)。全部使用場景 04 第 85 影格，3000 × 2000，最大取樣 128，自適應閾值 0.02，光斑比例 1.2。太陽為檔案預設，算圖時另加密度 0.0004 的薄霧（未儲存）。
+11 個機位儲存在 [`detail-cameras-r85.blend`](../cameras/detail-cameras-r85.blend)。全部使用場景 04 第 85 影格，3000 × 2000，最大取樣 128，自適應閾值 0.02，光斑比例 1.2。太陽為檔案預設，算圖時另加密度 0.0004 的薄霧（未儲存）。每張耗時 42–83 秒，顯示卡同上。編號沿用原始拍攝清單，因此不連續。
 
 | # | 畫面 | 焦距 | 光圈 | 對焦距離 | 位置 x / y / z (m) | 曝光 (EV) |
 |---:|---|---:|---:|---:|---|---:|
 | 03 | [俯視內側線陣](../renders/detail-r85/03-inner-array-from-above.jpg) | 38 mm | f/1.6 | 9.5 m | -8.2 / -19.2 / 26.6 | 0.95 |
 | 04 | [遮陽傘骨架](../renders/detail-r85/04-parasol-frame.jpg) | 18 mm | f/3.5 | 2.3 m | 17.45 / -43.25 / 1.1 | 1.00 |
-| 06 | [俯視混音臺](../renders/detail-r85/06-mixer-top-down.jpg) | 35 mm | f/3.5 | 1.0 m | 0 / -14.25 / 4.55 | 0.90 |
+| 06 | [俯視混音臺](../renders/detail-r85/06-mixer-top-down.jpg) | 35 mm | f/3.5 | 1.0 m | 0.0 / -14.25 / 4.55 | 0.90 |
 | 07 | [DJ 臺桁架燈](../renders/detail-r85/07-booth-key-light.jpg) | 60 mm | f/2.8 | 2.0 m | -2.6 / -17.9 / 3.4 | 0.90 |
 | 08 | [搖頭燈](../renders/detail-r85/08-moving-head.jpg) | 48 mm | f/2.0 | 2.3 m | -8.3 / -45.6 / 1.75 | 0.65 |
 | 10 | [拱門燈具](../renders/detail-r85/10-arch-light.jpg) | 55 mm | f/2.8 | 2.1 m | 12.4 / -5.4 / 5.1 | 0.85 |
 | 11 | [臺前音箱](../renders/detail-r85/11-pit-speakers.jpg) | 40 mm | f/2.0 | 3.5 m | -4.6 / -26.4 / 0.9 | 0.65 |
-| 13 | [攝影機操作側](../renders/detail-r85/13-broadcast-camera.jpg) | 42 mm | f/2.0 | 2.0 m | -5 / -51.2 / 2.55 | 0.60 |
+| 13 | [攝影機操作側](../renders/detail-r85/13-broadcast-camera.jpg) | 42 mm | f/2.0 | 2.0 m | -5.0 / -51.2 / 2.55 | 0.60 |
 | 15 | [主塔羽翼](../renders/detail-r85/15-mast-crown.jpg) | 26 mm | f/2.0 | 6.8 m | 3.6 / -2.4 / 55.5 | 0.60 |
 | 19 | [音響塔頂燈具](../renders/detail-r85/19-tower-head-lights.jpg) | 44 mm | f/2.0 | 5.0 m | -28.4 / -21.2 / 23.6 | 0.95 |
 | 20 | [噴泉噴管](../renders/detail-r85/20-fountain-nozzles.jpg) | 50 mm | f/2.0 | 2.7 m | -3.5 / -46.3 / 1.55 | 0.60 |
@@ -218,7 +218,7 @@ Tomorrowland 2022 主舞台的完整 Blender 場景，由 Vertex Studio 製作�
 ├── scripts/
 │   └── join-model.ps1              合併模型分卷並校驗
 ├── LICENSE.md                      個人學習授權條款
-└── SHA256SUMS.txt
+└── SHA256SUMS.txt                  模型和分卷的 SHA-256
 ```
 
 ## 取得模型
@@ -253,16 +253,18 @@ shasum -a 256 tomorrowland-2022-mainstage-r85.blend
 blender -b tomorrowland-2022-mainstage-r85.blend -S "04 | Late sun - photography" -o "//out_####" -F PNG -f 85
 ```
 
-### 附加電影機位
+輸出圖片儲存在模型所在的資料夾。這條命令使用場景自帶的攝影機和設定：1920 × 2400，最大取樣 96。
+
+### 附加機位
 
 1. 開啟模型，選擇 File > Append。
-2. 開啟 `cinema-cameras-r85.blend`，進入 `Collection`。
-3. 選擇 `Vertex Studio | Cinema cameras R85`。
-4. 每個機位的自訂屬性裡有對應的 `frame` 和 `exposure`，需要手動設到場景。
+2. 開啟 `cinema-cameras-r85.blend` 或 `detail-cameras-r85.blend`，進入 `Collection`。
+3. 選擇 `Vertex Studio | Cinema cameras R85` 或 `Vertex Studio | Detail cameras R85`。
+4. 把要用的機位設為場景攝影機，再按上文設定解析度。`frame` 和 `exposure` 存在機位的自訂屬性裡，需要手動設到場景。
 
 ### 煙霧和煙火快取
 
-CO2 和煙火使用 Mantaflow 快取，體積約 22.7 GB，不在儲存庫內。沒有快取時，模擬的煙霧和火焰不會出現。模型預設從 `//..\..\fluid-cache\` 讀取：
+CO2 和煙火使用 Mantaflow 快取，體積約 22.7 GB，不在儲存庫內。沒有快取時，模擬的煙霧和火焰不會出現。模型預設從 `//..\..\fluid-cache\`（.blend 所在資料夾往上兩層）讀取：
 
 | 快取 | 域解析度 |
 |---|---:|
@@ -273,11 +275,11 @@ CO2 和煙火使用 Mantaflow 快取，體積約 22.7 GB，不在儲存庫內。
 
 ## 授權與版權
 
-© 2026 Vertex Studio。保留所有權利。**本專案僅授權個人學習使用。**完整條款見 [LICENSE.md](../LICENSE.md)。
+© 2026 Vertex Studio。保留所有權利。**本專案僅授權個人學習使用**。完整條款見 [LICENSE.md](../LICENSE.md)。
 
 - **商業用途**：須同時取得 Tomorrowland 相關權利人和 Vertex Studio 的書面同意，只有一方同意無效。
 - **重新發布**：未經 Vertex Studio 書面同意，不得散布模型、算圖或其修改版。
 - **授權聯絡**：[Support@VertexStudio.au](mailto:Support@VertexStudio.au)
-- Tomorrowland 的名稱、標誌和舞臺設計歸其權利人所有，本授權不包含這些權利。
+- Tomorrowland 的名稱、標誌和舞臺設計歸其權利人所有，本授權不包含這些權利，也不代表 Tomorrowland 的認可。
 - 部分貼圖和 HDRI 來自 [Poly Haven](https://polyhaven.com)（CC0）。
 - 模型內打包的現場參考照片僅用於建模比對，版權歸原作者所有。

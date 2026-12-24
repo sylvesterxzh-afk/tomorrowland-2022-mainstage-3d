@@ -4,16 +4,16 @@
 
 <a href="../renders/cinema/01-golden-hour-hero.jpg"><img src="../renders/preview/cinema-01-golden-hour-hero.jpg" width="100%" alt="Escenario a contraluz"></a>
 
-Una escena completa de Blender del escenario principal de Tomorrowland 2022, creada por Vertex Studio ([VertexStudio.au](https://vertexstudio.au)). El mástil central, las alas, las arcadas, los observatorios, la cabina de DJ y todo el recinto están en un solo archivo, con iluminación de día, de atardecer, de espectáculo al anochecer y nocturna. La versión actual es **R85**.
+Una escena completa de Blender del escenario principal de Tomorrowland 2022, creada por Vertex Studio ([VertexStudio.au](https://vertexstudio.au)). El mástil central, las alas, las arcadas, los observatorios, la cabina de DJ y todo el recinto están en un solo archivo, con cinco iluminaciones para elegir. La versión actual es **R85**.
 
 > Solo para aprendizaje personal. El uso comercial requiere el consentimiento por escrito de los titulares de Tomorrowland y de Vertex Studio. Consulta la [licencia](../LICENSE.md).
 
 ## Lo más destacado
 
 - **El escenario completo**: 46.471 objetos, 1.937 materiales y más de 1.000 millones de triángulos, contando las copias vinculadas.
-- **Cinco iluminaciones**: día, hora dorada, noche, atardecer y espectáculo al anochecer. Cada escena de espectáculo tiene 1.161 luces además del sol.
+- **Cinco iluminaciones**: día (01), hora dorada (02), noche (03), atardecer (04) y espectáculo al anochecer (05). Las escenas de espectáculo 02, 03 y 05 tienen 1.161 luces cada una, además del sol.
 - **Línea de tiempo del espectáculo**: la escena nocturna dura 3.793 fotogramas a 24 fps, unos 2 min 38 s.
-- **Cámaras de cine**: 15 cámaras con enfoque y profundidad de campo, en un archivo aparte que se puede anexar.
+- **Cámaras listas para usar**: 15 cámaras de cine y 11 de detalle con enfoque y profundidad de campo, en dos archivos que se pueden anexar.
 - **Detalle en primer plano**: el equipo de DJ, los herrajes de los line arrays, la estructura de las sombrillas, los focos y las esculturas de los guardianes están modelados para verse de cerca.
 
 ## Galería
@@ -84,7 +84,7 @@ Haz clic en una imagen para verla a tamaño completo.
 <tr><td colspan="1" align="center"><a href="../renders/floor-logo/01-floor-logo-stage.jpg"><img src="../renders/preview/floor-logo-01-floor-logo-stage.jpg" width="100%" alt="Logotipo al atardecer"></a><br><sub>Logotipo al atardecer</sub></td><td colspan="1" align="center"><a href="../renders/floor-logo/03-floor-logo-dusk.jpg"><img src="../renders/preview/floor-logo-03-floor-logo-dusk.jpg" width="100%" alt="Logotipo al anochecer"></a><br><sub>Logotipo al anochecer</sub></td></tr>
 </table>
 
-<sub>Las vistas generales, «Escenario al anochecer» y «Esculturas y ornamentos» se renderizaron en la fase R84; el resto, con R85.</sub>
+<sub>Las vistas generales, «Escenario al anochecer», «Telescopio» y «Esculturas y ornamentos» se renderizaron en la fase R84; el resto, con R85.</sub>
 
 ## Especificaciones técnicas
 
@@ -109,19 +109,19 @@ Haz clic en una imagen para verla a tamaño completo.
 | Vértices (únicos, antes de modificadores) | 23.676.591 |
 | Caras (únicas, antes de modificadores) | 26.246.933 |
 | Triángulos (únicos, antes de modificadores) | 41.953.036 |
-| Triángulos (escena 04, con copias vinculadas) | 1.017.430.611 |
-| Triángulos (escena 05, con copias vinculadas) | 1.221.007.392 |
+| Triángulos (escena 04, con copias vinculadas, antes de modificadores) | 1.017.430.611 |
+| Triángulos (escena 05, con copias vinculadas, antes de modificadores) | 1.221.007.392 |
 | Materiales | 1.937 |
 | Bloques de datos de luz | 2.333 |
 | Acciones | 8.339 |
 | Colecciones | 359 |
-| Imágenes (todas empaquetadas, 148 MB) | 59 |
+| Imágenes (todas empaquetadas, 148 MiB) | 59 |
 
 Modificadores principales: Bevel 4.847; Weighted Normal 4.064; Fluid 636; Subdivision 504; Displace 504.
 
 ### Escenas
 
-| Escena | Fotogramas | Fotograma inicial | Luces | Resolución | Muestras | Exposición (EV) |
+| Escena | Fotogramas | Fotograma predeterminado | Luces | Resolución predeterminada | Muestras | Exposición (EV) |
 |---|---|---:|---|---|---:|---:|
 | `01 \| Daylight - workshop and arena` | 1–250 | 85 | sol 1, área 5 | 3840 × 1816 | 64 | 0,48 |
 | `02 \| Golden hour - live show` | 1537–1728 | 1624 | sol 2, foco 467, área 641, punto 53 | 3840 × 1816 | 32 | 4,50 |
@@ -130,7 +130,7 @@ Modificadores principales: Bevel 4.847; Weighted Normal 4.064; Fluid 636; Subdiv
 | `05 \| Dusk show - photography` | 1537–1728 | 1624 | sol 2, foco 467, área 641, punto 53 | 1920 × 1280 | 64 | 4,75 |
 
 - Las cinco escenas van a 24 fps.
-- Rebotes de luz (total / difuso / brillo / transmisión / volumen): 12 / 4 / 4 / 12 / 0 en 01 y 04, 8 / 3 / 4 / 4 / 2 en 02, 03 y 05.
+- Rebotes de luz (total / difuso / brillante / transmisión / volumen): 12 / 4 / 4 / 12 / 0 en 01 y 04, 8 / 3 / 4 / 4 / 2 en 02, 03 y 05.
 - El desenfoque de movimiento está activo en 02, 03 y 05.
 - Otras dos escenas `Final 2K` contienen las simulaciones Mantaflow de CO2 y pirotecnia. No están pensadas para renderizar.
 
@@ -185,18 +185,18 @@ Los planos 01–11 usan la escena 04 en el fotograma 85 y los planos 12–15 la 
 
 ### Cámaras de detalle
 
-Las 11 cámaras están en [`detail-cameras-r85.blend`](../cameras/detail-cameras-r85.blend). Todos los planos usan la escena 04 en el fotograma 85, 3000 × 2000, hasta 128 muestras, umbral adaptativo 0,02 y relación de bokeh 1,2. El sol es el del archivo. Para el render se añadió neblina con densidad 0,0004, que no está guardada.
+Las 11 cámaras están en [`detail-cameras-r85.blend`](../cameras/detail-cameras-r85.blend). Todos los planos usan la escena 04 en el fotograma 85, 3000 × 2000, hasta 128 muestras, umbral adaptativo 0,02 y relación de bokeh 1,2. El sol es el del archivo. Para el render se añadió neblina con densidad 0,0004, que no está guardada. Cada imagen tardó entre 42 y 83 s en la misma GPU. Los números siguen la lista de planos original, por lo que no son consecutivos.
 
 | # | Plano | Focal | Apertura | Distancia de enfoque | Posición x / y / z (m) | Exposición (EV) |
 |---:|---|---:|---:|---:|---|---:|
 | 03 | [Line array interior desde arriba](../renders/detail-r85/03-inner-array-from-above.jpg) | 38 mm | f/1,6 | 9,5 m | -8,2 / -19,2 / 26,6 | 0,95 |
 | 04 | [Estructura de la sombrilla](../renders/detail-r85/04-parasol-frame.jpg) | 18 mm | f/3,5 | 2,3 m | 17,45 / -43,25 / 1,1 | 1,00 |
-| 06 | [Mezclador desde arriba](../renders/detail-r85/06-mixer-top-down.jpg) | 35 mm | f/3,5 | 1,0 m | 0 / -14,25 / 4,55 | 0,90 |
+| 06 | [Mezclador desde arriba](../renders/detail-r85/06-mixer-top-down.jpg) | 35 mm | f/3,5 | 1,0 m | 0,0 / -14,25 / 4,55 | 0,90 |
 | 07 | [Foco de la cabina de DJ](../renders/detail-r85/07-booth-key-light.jpg) | 60 mm | f/2,8 | 2,0 m | -2,6 / -17,9 / 3,4 | 0,90 |
 | 08 | [Cabeza móvil](../renders/detail-r85/08-moving-head.jpg) | 48 mm | f/2,0 | 2,3 m | -8,3 / -45,6 / 1,75 | 0,65 |
 | 10 | [Foco del arco](../renders/detail-r85/10-arch-light.jpg) | 55 mm | f/2,8 | 2,1 m | 12,4 / -5,4 / 5,1 | 0,85 |
 | 11 | [Altavoces del foso](../renders/detail-r85/11-pit-speakers.jpg) | 40 mm | f/2,0 | 3,5 m | -4,6 / -26,4 / 0,9 | 0,65 |
-| 13 | [Cámara, lado del operador](../renders/detail-r85/13-broadcast-camera.jpg) | 42 mm | f/2,0 | 2,0 m | -5 / -51,2 / 2,55 | 0,60 |
+| 13 | [Cámara, lado del operador](../renders/detail-r85/13-broadcast-camera.jpg) | 42 mm | f/2,0 | 2,0 m | -5,0 / -51,2 / 2,55 | 0,60 |
 | 15 | [Remate del mástil](../renders/detail-r85/15-mast-crown.jpg) | 26 mm | f/2,0 | 6,8 m | 3,6 / -2,4 / 55,5 | 0,60 |
 | 19 | [Focos en la torre de sonido](../renders/detail-r85/19-tower-head-lights.jpg) | 44 mm | f/2,0 | 5,0 m | -28,4 / -21,2 / 23,6 | 0,95 |
 | 20 | [Boquillas de la fuente](../renders/detail-r85/20-fountain-nozzles.jpg) | 50 mm | f/2,0 | 2,7 m | -3,5 / -46,3 / 1,55 | 0,60 |
@@ -218,7 +218,7 @@ Las 11 cámaras están en [`detail-cameras-r85.blend`](../cameras/detail-cameras
 ├── scripts/
 │   └── join-model.ps1              une las partes del modelo y las verifica
 ├── LICENSE.md                      licencia de aprendizaje personal
-└── SHA256SUMS.txt
+└── SHA256SUMS.txt                  SHA-256 del modelo y sus partes
 ```
 
 ## Obtener el modelo
@@ -253,16 +253,18 @@ shasum -a 256 tomorrowland-2022-mainstage-r85.blend
 blender -b tomorrowland-2022-mainstage-r85.blend -S "04 | Late sun - photography" -o "//out_####" -F PNG -f 85
 ```
 
-### Anexar las cámaras de cine
+La imagen se guarda junto al modelo. El comando usa la cámara y los ajustes de la escena: 1920 × 2400, hasta 96 muestras.
+
+### Anexar las cámaras
 
 1. Abre el modelo y elige File > Append.
-2. Abre `cinema-cameras-r85.blend` y entra en `Collection`.
-3. Selecciona `Vertex Studio | Cinema cameras R85`.
-4. Cada cámara guarda su `frame` y su `exposure` como propiedades personalizadas. Hay que ponerlas a mano en la escena.
+2. Abre `cinema-cameras-r85.blend` o `detail-cameras-r85.blend` y entra en `Collection`.
+3. Selecciona `Vertex Studio | Cinema cameras R85` o `Vertex Studio | Detail cameras R85`.
+4. Define la cámara elegida como cámara de la escena y ajusta la resolución indicada más arriba. `frame` y `exposure` están guardados en cada cámara como propiedades personalizadas. Hay que ponerlos a mano en la escena.
 
 ### Caché de humo y pirotecnia
 
-El CO2 y la pirotecnia usan una caché de Mantaflow de unos 22,7 GB que no está en el repositorio. Sin ella no aparecen el humo ni las llamas simulados. El modelo la busca en `//..\..\fluid-cache\`:
+El CO2 y la pirotecnia usan una caché de Mantaflow de unos 22,7 GB que no está en el repositorio. Sin ella no aparecen el humo ni las llamas simulados. El modelo la busca en `//..\..\fluid-cache\` (dos carpetas por encima del archivo .blend):
 
 | Caché | Resolución del dominio |
 |---|---:|
@@ -278,6 +280,6 @@ El CO2 y la pirotecnia usan una caché de Mantaflow de unos 22,7 GB que no está
 - **El uso comercial** requiere el consentimiento por escrito tanto de los titulares de los derechos de Tomorrowland como de Vertex Studio. No basta con el de una sola parte.
 - **La redistribución** del modelo, los renders o versiones modificadas requiere el consentimiento por escrito de Vertex Studio.
 - **Contacto para licencias**: [Support@VertexStudio.au](mailto:Support@VertexStudio.au)
-- El nombre, los logotipos y el diseño del escenario de Tomorrowland pertenecen a sus respectivos titulares. Esta licencia no concede derechos sobre ellos.
+- El nombre, los logotipos y el diseño del escenario de Tomorrowland pertenecen a sus respectivos titulares. Esta licencia no concede derechos sobre ellos ni implica el respaldo de Tomorrowland.
 - Algunas texturas e imágenes HDRI proceden de [Poly Haven](https://polyhaven.com) (CC0).
 - Las fotos de referencia incluidas en el modelo son solo para comparar y pertenecen a sus autores.

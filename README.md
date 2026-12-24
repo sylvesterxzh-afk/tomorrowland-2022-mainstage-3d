@@ -4,17 +4,17 @@
 
 <a href="renders/cinema/01-golden-hour-hero.jpg"><img src="renders/preview/cinema-01-golden-hour-hero.jpg" width="100%" alt="Backlit stage"></a>
 
-A complete Blender scene of the Tomorrowland 2022 main stage, made by Vertex Studio ([VertexStudio.au](https://vertexstudio.au)). The central mast, wings, arcades, observatories, DJ booth and the whole arena floor sit in one file, with daylight, late sun, dusk show and night lighting to switch between. The current version is **R85**.
+A complete Blender scene of the Tomorrowland 2022 main stage, made by Vertex Studio ([VertexStudio.au](https://vertexstudio.au)). The central mast, wings, arcades, observatories, DJ booth and the whole arena floor sit in one file, with five lighting setups to switch between. The current version is **R85**.
 
 > For personal learning only. Commercial use needs written consent from both the Tomorrowland rights holders and Vertex Studio. See the [license](LICENSE.md).
 
 ## Highlights
 
 - **The whole stage**: 46,471 objects, 1,937 materials and more than 1 billion triangles including linked copies.
-- **Five lighting setups**: daylight, golden hour, night, late sun and dusk show. Each show scene has 1,161 lights besides the sun.
+- **Five lighting setups**: daylight (01), golden hour (02), night (03), late sun (04) and dusk show (05). The show scenes 02, 03 and 05 each have 1,161 lights besides the sun.
 - **Show timeline**: the night scene runs for 3,793 frames at 24 fps, about 2 min 38 s.
-- **Cinema cameras**: 15 cameras with focus and depth of field, saved in a separate file you can append.
-- **Close-up detail**: the DJ equipment, line array rigging, parasol frames, stage lights and guardian sculptures are modelled for close-up shots.
+- **Ready-made cameras**: 15 cinema cameras and 11 detail cameras with focus and depth of field, saved in two files you can append.
+- **Close-up detail**: the DJ equipment, line array rigging, parasol frames, stage lights and guardian sculptures are modeled for close-up shots.
 
 ## Gallery
 
@@ -84,7 +84,7 @@ Click an image to open it at full size.
 <tr><td colspan="1" align="center"><a href="renders/floor-logo/01-floor-logo-stage.jpg"><img src="renders/preview/floor-logo-01-floor-logo-stage.jpg" width="100%" alt="Floor logo in late sun"></a><br><sub>Floor logo in late sun</sub></td><td colspan="1" align="center"><a href="renders/floor-logo/03-floor-logo-dusk.jpg"><img src="renders/preview/floor-logo-03-floor-logo-dusk.jpg" width="100%" alt="Floor logo at dusk"></a><br><sub>Floor logo at dusk</sub></td></tr>
 </table>
 
-<sub>The overview images, "Dusk stage" and "Sculpture and ornament" were rendered at the R84 stage, the rest from R85.</sub>
+<sub>The overview images, "Dusk stage", "Telescope" and "Sculpture and ornament" were rendered at the R84 stage, the rest from R85.</sub>
 
 ## Technical specifications
 
@@ -92,7 +92,7 @@ Click an image to open it at full size.
 |---|---|
 | Software | Blender 5.3.1, saved in the 5.3 file format |
 | Renderer | Cycles (OptiX), denoised with OpenImageDenoise |
-| Colour management | AgX |
+| Color management | AgX |
 | Units | Metric, 1 unit = 1 m |
 | Main stage structure width | about 115.8 m |
 | Width including both observatories | about 129.6 m |
@@ -109,13 +109,13 @@ Click an image to open it at full size.
 | Vertices (unique, before modifiers) | 23,676,591 |
 | Faces (unique, before modifiers) | 26,246,933 |
 | Triangles (unique, before modifiers) | 41,953,036 |
-| Triangles (late sun scene, with linked copies) | 1,017,430,611 |
-| Triangles (dusk scene, with linked copies) | 1,221,007,392 |
+| Triangles (scene 04, with linked copies, before modifiers) | 1,017,430,611 |
+| Triangles (scene 05, with linked copies, before modifiers) | 1,221,007,392 |
 | Materials | 1,937 |
 | Light data-blocks | 2,333 |
 | Actions | 8,339 |
 | Collections | 359 |
-| Image files (all packed, 148 MB) | 59 |
+| Image files (all packed, 148 MiB) | 59 |
 
 Main modifiers: Bevel 4,847, Weighted Normal 4,064, Fluid 636, Subdivision 504, Displace 504.
 
@@ -185,18 +185,18 @@ Shots 01–11 use scene 04 at frame 85, shots 12–15 use scene 05 at frame 1624
 
 ### Detail cameras
 
-The 11 cameras are in [`detail-cameras-r85.blend`](cameras/detail-cameras-r85.blend). All shots use scene 04 at frame 85, 3000 × 2000, up to 128 samples, adaptive threshold 0.02 and a bokeh ratio of 1.2. The sun is as saved in the file. Haze with a density of 0.0004 was added for rendering and is not saved.
+The 11 cameras are in [`detail-cameras-r85.blend`](cameras/detail-cameras-r85.blend). All shots use scene 04 at frame 85, 3000 × 2000, up to 128 samples, adaptive threshold 0.02 and a bokeh ratio of 1.2. The sun is as saved in the file. Haze with a density of 0.0004 was added for rendering and is not saved. Each frame took 42–83 s on the same GPU. The numbers follow the original shot list, so there are gaps.
 
 | # | Shot | Lens | Aperture | Focus distance | Position x / y / z (m) | Exposure (EV) |
 |---:|---|---:|---:|---:|---|---:|
 | 03 | [Inner line array from above](renders/detail-r85/03-inner-array-from-above.jpg) | 38 mm | f/1.6 | 9.5 m | -8.2 / -19.2 / 26.6 | 0.95 |
 | 04 | [Parasol frame](renders/detail-r85/04-parasol-frame.jpg) | 18 mm | f/3.5 | 2.3 m | 17.45 / -43.25 / 1.1 | 1.00 |
-| 06 | [Mixer from above](renders/detail-r85/06-mixer-top-down.jpg) | 35 mm | f/3.5 | 1.0 m | 0 / -14.25 / 4.55 | 0.90 |
+| 06 | [Mixer from above](renders/detail-r85/06-mixer-top-down.jpg) | 35 mm | f/3.5 | 1.0 m | 0.0 / -14.25 / 4.55 | 0.90 |
 | 07 | [Booth truss light](renders/detail-r85/07-booth-key-light.jpg) | 60 mm | f/2.8 | 2.0 m | -2.6 / -17.9 / 3.4 | 0.90 |
 | 08 | [Moving head](renders/detail-r85/08-moving-head.jpg) | 48 mm | f/2.0 | 2.3 m | -8.3 / -45.6 / 1.75 | 0.65 |
 | 10 | [Arch light](renders/detail-r85/10-arch-light.jpg) | 55 mm | f/2.8 | 2.1 m | 12.4 / -5.4 / 5.1 | 0.85 |
 | 11 | [Pit speakers](renders/detail-r85/11-pit-speakers.jpg) | 40 mm | f/2.0 | 3.5 m | -4.6 / -26.4 / 0.9 | 0.65 |
-| 13 | [Camera, operator side](renders/detail-r85/13-broadcast-camera.jpg) | 42 mm | f/2.0 | 2.0 m | -5 / -51.2 / 2.55 | 0.60 |
+| 13 | [Camera, operator side](renders/detail-r85/13-broadcast-camera.jpg) | 42 mm | f/2.0 | 2.0 m | -5.0 / -51.2 / 2.55 | 0.60 |
 | 15 | [Mast crown](renders/detail-r85/15-mast-crown.jpg) | 26 mm | f/2.0 | 6.8 m | 3.6 / -2.4 / 55.5 | 0.60 |
 | 19 | [Lights on the PA tower](renders/detail-r85/19-tower-head-lights.jpg) | 44 mm | f/2.0 | 5.0 m | -28.4 / -21.2 / 23.6 | 0.95 |
 | 20 | [Fountain nozzles](renders/detail-r85/20-fountain-nozzles.jpg) | 50 mm | f/2.0 | 2.7 m | -3.5 / -46.3 / 1.55 | 0.60 |
@@ -218,7 +218,7 @@ The 11 cameras are in [`detail-cameras-r85.blend`](cameras/detail-cameras-r85.bl
 ├── scripts/
 │   └── join-model.ps1              joins the model parts and checks them
 ├── LICENSE.md                      personal learning license
-└── SHA256SUMS.txt
+└── SHA256SUMS.txt                  SHA-256 of the model and its parts
 ```
 
 ## Get the model
@@ -253,16 +253,18 @@ shasum -a 256 tomorrowland-2022-mainstage-r85.blend
 blender -b tomorrowland-2022-mainstage-r85.blend -S "04 | Late sun - photography" -o "//out_####" -F PNG -f 85
 ```
 
-### Append the cinema cameras
+The image is saved next to the model. The command uses the camera and settings stored in the scene: 1920 × 2400, up to 96 samples.
+
+### Append the cameras
 
 1. Open the model and choose File > Append.
-2. Open `cinema-cameras-r85.blend` and go into `Collection`.
-3. Select `Vertex Studio | Cinema cameras R85`.
-4. Each camera stores its `frame` and `exposure` as custom properties. Set them on the scene by hand.
+2. Open `cinema-cameras-r85.blend` or `detail-cameras-r85.blend` and go into `Collection`.
+3. Select `Vertex Studio | Cinema cameras R85` or `Vertex Studio | Detail cameras R85`.
+4. Make the camera you want the scene camera and set the resolution given above. `frame` and `exposure` are stored on each camera as custom properties. Set them on the scene by hand.
 
 ### Smoke and pyro cache
 
-CO2 and pyro use a Mantaflow cache of about 22.7 GB, which is not in this repository. Without it, the simulated smoke and flames do not appear. The model looks for it in `//..\..\fluid-cache\`:
+CO2 and pyro use a Mantaflow cache of about 22.7 GB, which is not in this repository. Without it, the simulated smoke and flames do not appear. The model looks for it in `//..\..\fluid-cache\` (two folders above the .blend file):
 
 | Cache | Domain resolution |
 |---|---:|
@@ -278,6 +280,6 @@ CO2 and pyro use a Mantaflow cache of about 22.7 GB, which is not in this reposi
 - **Commercial use** needs written consent from both the relevant Tomorrowland rights holders and Vertex Studio. Consent from only one of them is not enough.
 - **Redistribution** of the model, the renders or modified versions needs written consent from Vertex Studio.
 - **Licensing contact**: [Support@VertexStudio.au](mailto:Support@VertexStudio.au)
-- The Tomorrowland name, logos and stage design belong to their respective owners. This license does not grant any rights to them.
+- The Tomorrowland name, logos and stage design belong to their respective owners. This license does not grant any rights to them and does not imply endorsement by Tomorrowland.
 - Some textures and HDRIs come from [Poly Haven](https://polyhaven.com) (CC0).
 - Reference photos packed in the model are for comparison only and remain the copyright of their authors.

@@ -4,16 +4,16 @@
 
 <a href="../renders/cinema/01-golden-hour-hero.jpg"><img src="../renders/preview/cinema-01-golden-hour-hero.jpg" width="100%" alt="逆光のステージ"></a>
 
-Tomorrowland 2022 メインステージの全体を再現した Blender シーンです。制作は Vertex Studio（[VertexStudio.au](https://vertexstudio.au)）。中央のマスト、両翼、アーケード、天文台、DJ ブース、会場の地面までを 1 つのファイルに収め、昼、夕日、夕暮れのショー、夜の照明を切り替えられます。現在のバージョンは **R85** です。
+Tomorrowland 2022 メインステージの全体を再現した Blender シーンです。制作は Vertex Studio（[VertexStudio.au](https://vertexstudio.au)）。中央のマスト、両翼、アーケード、天文台、DJ ブース、会場の地面までを 1 つのファイルに収め、5 種類の照明を切り替えられます。現在のバージョンは **R85** です。
 
 > 個人の学習目的に限り利用できます。商用利用には Tomorrowland の権利者と Vertex Studio 双方の書面による同意が必要です。[ライセンス](../LICENSE.md)をご覧ください。
 
 ## 見どころ
 
 - **ステージ全体**：オブジェクト 46,471 個、マテリアル 1,937 種、リンク複製を含む三角面は 10 億以上。
-- **5 種類の照明**：昼、ゴールデンアワー、夜、夕日、夕暮れのショー。ショーの各シーンには太陽のほかに 1,161 灯のライトがあります。
+- **5 種類の照明**：昼（01）、ゴールデンアワー（02）、夜（03）、夕日（04）、夕暮れのショー（05）。ショーのシーン 02・03・05 には、太陽のほかに各 1,161 灯のライトがあります。
 - **ショーのタイムライン**：夜のシーンは 24 fps で 3,793 フレーム、約 2 分 38 秒。
-- **シネマカメラ**：ピントと被写界深度を設定した 15 台のカメラを、アペンド用の別ファイルに保存。
+- **設定済みカメラ**：ピントと被写界深度を設定したシネマカメラ 15 台とディテールカメラ 11 台を、アペンド用の 2 ファイルに保存。
 - **近景のディテール**：DJ 機材、ラインアレイの吊り金具、パラソルの骨組み、ステージの灯具、守護者の彫像は寄りのカットにも対応。
 
 ## ギャラリー
@@ -84,7 +84,7 @@ Tomorrowland 2022 メインステージの全体を再現した Blender シー�
 <tr><td colspan="1" align="center"><a href="../renders/floor-logo/01-floor-logo-stage.jpg"><img src="../renders/preview/floor-logo-01-floor-logo-stage.jpg" width="100%" alt="夕日のフロアロゴ"></a><br><sub>夕日のフロアロゴ</sub></td><td colspan="1" align="center"><a href="../renders/floor-logo/03-floor-logo-dusk.jpg"><img src="../renders/preview/floor-logo-03-floor-logo-dusk.jpg" width="100%" alt="夕暮れのフロアロゴ"></a><br><sub>夕暮れのフロアロゴ</sub></td></tr>
 </table>
 
-<sub>全景、「夕暮れのステージ」、「彫像と装飾」は R84 段階、それ以外は R85 のレンダリングです。</sub>
+<sub>全景、「夕暮れのステージ」、「望遠鏡」、「彫像と装飾」は R84 段階、それ以外は R85 のレンダリングです。</sub>
 
 ## 技術仕様
 
@@ -109,13 +109,13 @@ Tomorrowland 2022 メインステージの全体を再現した Blender シー�
 | 頂点（重複なし、モディファイアー適用前） | 23,676,591 |
 | 面（重複なし、モディファイアー適用前） | 26,246,933 |
 | 三角面（重複なし、モディファイアー適用前） | 41,953,036 |
-| 三角面（夕日シーン、リンク複製を含む） | 1,017,430,611 |
-| 三角面（夕暮れシーン、リンク複製を含む） | 1,221,007,392 |
+| 三角面（シーン 04、リンク複製を含む、モディファイアー適用前） | 1,017,430,611 |
+| 三角面（シーン 05、リンク複製を含む、モディファイアー適用前） | 1,221,007,392 |
 | マテリアル | 1,937 |
 | ライトデータブロック | 2,333 |
 | アクション | 8,339 |
 | コレクション | 359 |
-| 画像ファイル（すべてパック済み、148 MB） | 59 |
+| 画像ファイル（すべてパック済み、148 MiB） | 59 |
 
 主なモディファイアー：Bevel 4,847、Weighted Normal 4,064、Fluid 636、Subdivision 504、Displace 504。
 
@@ -185,18 +185,18 @@ Tomorrowland 2022 メインステージの全体を再現した Blender シー�
 
 ### ディテールカメラ
 
-11 台のカメラは [`detail-cameras-r85.blend`](../cameras/detail-cameras-r85.blend) にあります。すべてシーン 04 のフレーム 85、3000 × 2000、最大 128 サンプル、適応しきい値 0.02、ボケ比率 1.2 です。太陽はファイルの既定値で、レンダリング時に密度 0.0004 のヘイズを追加しています（未保存）。
+11 台のカメラは [`detail-cameras-r85.blend`](../cameras/detail-cameras-r85.blend) にあります。すべてシーン 04 のフレーム 85、3000 × 2000、最大 128 サンプル、適応しきい値 0.02、ボケ比率 1.2 です。太陽はファイルの既定値で、レンダリング時に密度 0.0004 のヘイズを追加しています（未保存）。1 枚あたり 42–83 秒（同じ GPU）。番号は元のカットリストのもので、連番ではありません。
 
 | # | カット | 焦点距離 | 絞り | ピント距離 | 位置 x / y / z (m) | 露出 (EV) |
 |---:|---|---:|---:|---:|---|---:|
 | 03 | [内側ラインアレイの俯瞰](../renders/detail-r85/03-inner-array-from-above.jpg) | 38 mm | f/1.6 | 9.5 m | -8.2 / -19.2 / 26.6 | 0.95 |
 | 04 | [パラソルの骨組み](../renders/detail-r85/04-parasol-frame.jpg) | 18 mm | f/3.5 | 2.3 m | 17.45 / -43.25 / 1.1 | 1.00 |
-| 06 | [ミキサーの俯瞰](../renders/detail-r85/06-mixer-top-down.jpg) | 35 mm | f/3.5 | 1.0 m | 0 / -14.25 / 4.55 | 0.90 |
+| 06 | [ミキサーの俯瞰](../renders/detail-r85/06-mixer-top-down.jpg) | 35 mm | f/3.5 | 1.0 m | 0.0 / -14.25 / 4.55 | 0.90 |
 | 07 | [DJ ブースのトラスライト](../renders/detail-r85/07-booth-key-light.jpg) | 60 mm | f/2.8 | 2.0 m | -2.6 / -17.9 / 3.4 | 0.90 |
 | 08 | [ムービングヘッド](../renders/detail-r85/08-moving-head.jpg) | 48 mm | f/2.0 | 2.3 m | -8.3 / -45.6 / 1.75 | 0.65 |
 | 10 | [アーチの灯具](../renders/detail-r85/10-arch-light.jpg) | 55 mm | f/2.8 | 2.1 m | 12.4 / -5.4 / 5.1 | 0.85 |
 | 11 | [ステージ前のスピーカー](../renders/detail-r85/11-pit-speakers.jpg) | 40 mm | f/2.0 | 3.5 m | -4.6 / -26.4 / 0.9 | 0.65 |
-| 13 | [カメラの操作側](../renders/detail-r85/13-broadcast-camera.jpg) | 42 mm | f/2.0 | 2.0 m | -5 / -51.2 / 2.55 | 0.60 |
+| 13 | [カメラの操作側](../renders/detail-r85/13-broadcast-camera.jpg) | 42 mm | f/2.0 | 2.0 m | -5.0 / -51.2 / 2.55 | 0.60 |
 | 15 | [マスト頂部の羽飾り](../renders/detail-r85/15-mast-crown.jpg) | 26 mm | f/2.0 | 6.8 m | 3.6 / -2.4 / 55.5 | 0.60 |
 | 19 | [PA タワー上の灯具](../renders/detail-r85/19-tower-head-lights.jpg) | 44 mm | f/2.0 | 5.0 m | -28.4 / -21.2 / 23.6 | 0.95 |
 | 20 | [噴水のノズル](../renders/detail-r85/20-fountain-nozzles.jpg) | 50 mm | f/2.0 | 2.7 m | -3.5 / -46.3 / 1.55 | 0.60 |
@@ -218,7 +218,7 @@ Tomorrowland 2022 メインステージの全体を再現した Blender シー�
 ├── scripts/
 │   └── join-model.ps1              モデルの分割ファイルを結合して検証
 ├── LICENSE.md                      個人学習ライセンス
-└── SHA256SUMS.txt
+└── SHA256SUMS.txt                  モデルと分割ファイルの SHA-256
 ```
 
 ## モデルの入手
@@ -253,16 +253,18 @@ shasum -a 256 tomorrowland-2022-mainstage-r85.blend
 blender -b tomorrowland-2022-mainstage-r85.blend -S "04 | Late sun - photography" -o "//out_####" -F PNG -f 85
 ```
 
-### シネマカメラをアペンド
+画像はモデルと同じフォルダーに保存されます。このコマンドはシーンに保存されたカメラと設定（1920 × 2400、最大 96 サンプル）を使います。
+
+### カメラをアペンド
 
 1. モデルを開き、File > Append を選びます。
-2. `cinema-cameras-r85.blend` を開き、`Collection` に入ります。
-3. `Vertex Studio | Cinema cameras R85` を選択します。
-4. 各カメラのカスタムプロパティに `frame` と `exposure` があります。シーンには手動で設定してください。
+2. `cinema-cameras-r85.blend` または `detail-cameras-r85.blend` を開き、`Collection` に入ります。
+3. `Vertex Studio | Cinema cameras R85` または `Vertex Studio | Detail cameras R85` を選択します。
+4. 使うカメラをシーンカメラに設定し、上記の解像度を設定します。`frame` と `exposure` は各カメラのカスタムプロパティにあるので、シーンには手動で設定してください。
 
 ### 煙と花火のキャッシュ
 
-CO2 と花火は約 22.7 GB の Mantaflow キャッシュを使いますが、このリポジトリには含まれません。キャッシュがない場合、シミュレーションの煙と炎は表示されません。モデルの参照先は `//..\..\fluid-cache\` です。
+CO2 と花火は約 22.7 GB の Mantaflow キャッシュを使いますが、このリポジトリには含まれません。キャッシュがない場合、シミュレーションの煙と炎は表示されません。モデルの参照先は `//..\..\fluid-cache\`（.blend のあるフォルダーの 2 階層上）です。
 
 | キャッシュ | ドメイン解像度 |
 |---|---:|
@@ -273,11 +275,11 @@ CO2 と花火は約 22.7 GB の Mantaflow キャッシュを使いますが、�
 
 ## ライセンスと著作権
 
-© 2026 Vertex Studio. All rights reserved. **本プロジェクトの利用は個人の学習目的に限ります。**全文は [LICENSE.md](../LICENSE.md)（英語・中国語）をご覧ください。
+© 2026 Vertex Studio. All rights reserved. **本プロジェクトの利用は個人の学習目的に限ります**。全文は [LICENSE.md](../LICENSE.md)（英語・中国語）をご覧ください。
 
 - **商用利用**には、Tomorrowland の権利者と Vertex Studio の両方から書面による同意が必要です。片方だけの同意では利用できません。
 - **再配布**：モデル、レンダー画像、およびその改変版を配布するには、Vertex Studio の書面による同意が必要です。
 - **ライセンスのお問い合わせ**：[Support@VertexStudio.au](mailto:Support@VertexStudio.au)
-- Tomorrowland の名称、ロゴ、ステージデザインは、それぞれの権利者に帰属します。本ライセンスはこれらの権利を許諾するものではありません。
+- Tomorrowland の名称、ロゴ、ステージデザインは、それぞれの権利者に帰属します。本ライセンスはこれらの権利を許諾するものではなく、Tomorrowland による承認を示すものでもありません。
 - 一部のテクスチャと HDRI は [Poly Haven](https://polyhaven.com)（CC0）のものです。
 - モデルにパックされた参考写真は比較用で、著作権はそれぞれの撮影者に帰属します。

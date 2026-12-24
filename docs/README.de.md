@@ -4,16 +4,16 @@
 
 <a href="../renders/cinema/01-golden-hour-hero.jpg"><img src="../renders/preview/cinema-01-golden-hour-hero.jpg" width="100%" alt="Bühne im Gegenlicht"></a>
 
-Eine vollständige Blender-Szene der Hauptbühne von Tomorrowland 2022, erstellt von Vertex Studio ([VertexStudio.au](https://vertexstudio.au)). Hauptmast, Flügel, Arkaden, Observatorien, DJ-Pult und das gesamte Gelände liegen in einer Datei. Umschalten lässt sich zwischen Tageslicht, tief stehender Sonne, Show in der Dämmerung und Nacht. Die aktuelle Version ist **R85**.
+Eine vollständige Blender-Szene der Hauptbühne von Tomorrowland 2022, erstellt von Vertex Studio ([VertexStudio.au](https://vertexstudio.au)). Hauptmast, Flügel, Arkaden, Observatorien, DJ-Pult und das gesamte Gelände liegen in einer Datei. Zwischen fünf Lichtstimmungen lässt sich umschalten. Die aktuelle Version ist **R85**.
 
 > Nur für das persönliche Lernen. Kommerzielle Nutzung erfordert die schriftliche Zustimmung der Rechteinhaber von Tomorrowland und von Vertex Studio. Siehe [Lizenz](../LICENSE.md).
 
 ## Höhepunkte
 
 - **Die gesamte Bühne**: 46.471 Objekte, 1.937 Materialien und mehr als 1 Milliarde Dreiecke einschließlich verknüpfter Kopien.
-- **Fünf Lichtstimmungen**: Tageslicht, goldene Stunde, Nacht, tief stehende Sonne und Show in der Dämmerung. Jede Show-Szene enthält neben der Sonne 1.161 Lichter.
+- **Fünf Lichtstimmungen**: Tageslicht (01), goldene Stunde (02), Nacht (03), tief stehende Sonne (04) und Show in der Dämmerung (05). Die Show-Szenen 02, 03 und 05 enthalten neben der Sonne je 1.161 Lichter.
 - **Show-Timeline**: Die Nachtszene umfasst 3.793 Bilder bei 24 fps, etwa 2 min 38 s.
-- **Kinokameras**: 15 Kameras mit Fokus und Schärfentiefe in einer eigenen Datei zum Anhängen.
+- **Fertige Kameras**: 15 Kinokameras und 11 Detailkameras mit Fokus und Schärfentiefe, in zwei Dateien zum Anhängen.
 - **Details für Nahaufnahmen**: Das DJ-Equipment, die Aufhängung der Line-Arrays, die Gestelle der Sonnenschirme, die Scheinwerfer und die Wächterskulpturen sind auch aus der Nähe ausgearbeitet.
 
 ## Galerie
@@ -84,7 +84,7 @@ Ein Klick auf ein Bild öffnet es in voller Größe.
 <tr><td colspan="1" align="center"><a href="../renders/floor-logo/01-floor-logo-stage.jpg"><img src="../renders/preview/floor-logo-01-floor-logo-stage.jpg" width="100%" alt="Bodenlogo bei tief stehender Sonne"></a><br><sub>Bodenlogo bei tief stehender Sonne</sub></td><td colspan="1" align="center"><a href="../renders/floor-logo/03-floor-logo-dusk.jpg"><img src="../renders/preview/floor-logo-03-floor-logo-dusk.jpg" width="100%" alt="Bodenlogo in der Dämmerung"></a><br><sub>Bodenlogo in der Dämmerung</sub></td></tr>
 </table>
 
-<sub>Die Übersichtsbilder, „Bühne in der Dämmerung“ und „Skulpturen und Ornamente“ stammen aus dem Stand R84, alle anderen aus R85.</sub>
+<sub>Die Übersichtsbilder, „Bühne in der Dämmerung“, „Teleskop“ und „Skulpturen und Ornamente“ stammen aus dem Stand R84, alle anderen aus R85.</sub>
 
 ## Technische Daten
 
@@ -109,13 +109,13 @@ Ein Klick auf ein Bild öffnet es in voller Größe.
 | Vertices (ohne Kopien, vor Modifikatoren) | 23.676.591 |
 | Flächen (ohne Kopien, vor Modifikatoren) | 26.246.933 |
 | Dreiecke (ohne Kopien, vor Modifikatoren) | 41.953.036 |
-| Dreiecke (Szene 04, mit verknüpften Kopien) | 1.017.430.611 |
-| Dreiecke (Szene 05, mit verknüpften Kopien) | 1.221.007.392 |
+| Dreiecke (Szene 04, mit verknüpften Kopien, vor Modifikatoren) | 1.017.430.611 |
+| Dreiecke (Szene 05, mit verknüpften Kopien, vor Modifikatoren) | 1.221.007.392 |
 | Materialien | 1.937 |
 | Licht-Datenblöcke | 2.333 |
 | Actions | 8.339 |
 | Collections | 359 |
-| Bilddateien (alle eingebettet, 148 MB) | 59 |
+| Bilddateien (alle eingebettet, 148 MiB) | 59 |
 
 Wichtigste Modifikatoren: Bevel 4.847; Weighted Normal 4.064; Fluid 636; Subdivision 504; Displace 504.
 
@@ -185,18 +185,18 @@ Die Motive 01–11 nutzen Szene 04, Bild 85, die Motive 12–15 Szene 05, Bild 1
 
 ### Detailkameras
 
-Die 11 Kameras liegen in [`detail-cameras-r85.blend`](../cameras/detail-cameras-r85.blend). Alle Bilder nutzen Szene 04, Bild 85, 3000 × 2000, maximal 128 Samples, adaptiver Schwellwert 0,02 und Bokeh-Verhältnis 1,2. Die Sonne entspricht der Datei. Dunst mit Dichte 0,0004 wurde nur zum Rendern ergänzt und ist nicht gespeichert.
+Die 11 Kameras liegen in [`detail-cameras-r85.blend`](../cameras/detail-cameras-r85.blend). Alle Bilder nutzen Szene 04, Bild 85, 3000 × 2000, maximal 128 Samples, adaptiver Schwellwert 0,02 und Bokeh-Verhältnis 1,2. Die Sonne entspricht der Datei. Dunst mit Dichte 0,0004 wurde nur zum Rendern ergänzt und ist nicht gespeichert. Pro Bild dauerte es 42–83 s auf derselben GPU. Die Nummern folgen der ursprünglichen Motivliste und sind daher nicht fortlaufend.
 
 | # | Motiv | Brennweite | Blende | Fokusabstand | Position x / y / z (m) | Belichtung (EV) |
 |---:|---|---:|---:|---:|---|---:|
 | 03 | [Inneres Line-Array von oben](../renders/detail-r85/03-inner-array-from-above.jpg) | 38 mm | f/1,6 | 9,5 m | -8,2 / -19,2 / 26,6 | 0,95 |
 | 04 | [Gestell des Sonnenschirms](../renders/detail-r85/04-parasol-frame.jpg) | 18 mm | f/3,5 | 2,3 m | 17,45 / -43,25 / 1,1 | 1,00 |
-| 06 | [Mischpult von oben](../renders/detail-r85/06-mixer-top-down.jpg) | 35 mm | f/3,5 | 1,0 m | 0 / -14,25 / 4,55 | 0,90 |
+| 06 | [Mischpult von oben](../renders/detail-r85/06-mixer-top-down.jpg) | 35 mm | f/3,5 | 1,0 m | 0,0 / -14,25 / 4,55 | 0,90 |
 | 07 | [Scheinwerfer am DJ-Pult](../renders/detail-r85/07-booth-key-light.jpg) | 60 mm | f/2,8 | 2,0 m | -2,6 / -17,9 / 3,4 | 0,90 |
 | 08 | [Moving Head](../renders/detail-r85/08-moving-head.jpg) | 48 mm | f/2,0 | 2,3 m | -8,3 / -45,6 / 1,75 | 0,65 |
 | 10 | [Leuchte am Bogen](../renders/detail-r85/10-arch-light.jpg) | 55 mm | f/2,8 | 2,1 m | 12,4 / -5,4 / 5,1 | 0,85 |
 | 11 | [Lautsprecher im Bühnengraben](../renders/detail-r85/11-pit-speakers.jpg) | 40 mm | f/2,0 | 3,5 m | -4,6 / -26,4 / 0,9 | 0,65 |
-| 13 | [Kamera von der Bedienseite](../renders/detail-r85/13-broadcast-camera.jpg) | 42 mm | f/2,0 | 2,0 m | -5 / -51,2 / 2,55 | 0,60 |
+| 13 | [Kamera von der Bedienseite](../renders/detail-r85/13-broadcast-camera.jpg) | 42 mm | f/2,0 | 2,0 m | -5,0 / -51,2 / 2,55 | 0,60 |
 | 15 | [Mastspitze](../renders/detail-r85/15-mast-crown.jpg) | 26 mm | f/2,0 | 6,8 m | 3,6 / -2,4 / 55,5 | 0,60 |
 | 19 | [Leuchten auf dem PA-Turm](../renders/detail-r85/19-tower-head-lights.jpg) | 44 mm | f/2,0 | 5,0 m | -28,4 / -21,2 / 23,6 | 0,95 |
 | 20 | [Fontänendüsen](../renders/detail-r85/20-fountain-nozzles.jpg) | 50 mm | f/2,0 | 2,7 m | -3,5 / -46,3 / 1,55 | 0,60 |
@@ -218,7 +218,7 @@ Die 11 Kameras liegen in [`detail-cameras-r85.blend`](../cameras/detail-cameras-
 ├── scripts/
 │   └── join-model.ps1              fügt die Modellteile zusammen und prüft sie
 ├── LICENSE.md                      Lizenz für persönliches Lernen
-└── SHA256SUMS.txt
+└── SHA256SUMS.txt                  SHA-256 des Modells und seiner Teile
 ```
 
 ## Modell herunterladen
@@ -253,16 +253,18 @@ shasum -a 256 tomorrowland-2022-mainstage-r85.blend
 blender -b tomorrowland-2022-mainstage-r85.blend -S "04 | Late sun - photography" -o "//out_####" -F PNG -f 85
 ```
 
-### Kinokameras anhängen
+Das Bild wird neben dem Modell gespeichert. Der Befehl nutzt Kamera und Einstellungen der Szene: 1920 × 2400, maximal 96 Samples.
+
+### Kameras anhängen
 
 1. Modell öffnen und File > Append wählen.
-2. `cinema-cameras-r85.blend` öffnen und zu `Collection` wechseln.
-3. `Vertex Studio | Cinema cameras R85` auswählen.
-4. Jede Kamera speichert `frame` und `exposure` als Custom Properties. Diese Werte von Hand in der Szene einstellen.
+2. `cinema-cameras-r85.blend` oder `detail-cameras-r85.blend` öffnen und zu `Collection` wechseln.
+3. `Vertex Studio | Cinema cameras R85` oder `Vertex Studio | Detail cameras R85` auswählen.
+4. Die gewünschte Kamera als Szenenkamera festlegen und die oben genannte Auflösung einstellen. `frame` und `exposure` stehen als Custom Properties an jeder Kamera und müssen von Hand in der Szene eingestellt werden.
 
 ### Cache für Rauch und Pyrotechnik
 
-CO2 und Pyrotechnik nutzen einen Mantaflow-Cache von etwa 22,7 GB, der nicht im Repository liegt. Ohne ihn fehlen der simulierte Rauch und die Flammen. Das Modell sucht ihn unter `//..\..\fluid-cache\`:
+CO2 und Pyrotechnik nutzen einen Mantaflow-Cache von etwa 22,7 GB, der nicht im Repository liegt. Ohne ihn fehlen der simulierte Rauch und die Flammen. Das Modell sucht ihn unter `//..\..\fluid-cache\` (zwei Ordner über der .blend-Datei):
 
 | Cache | Domain-Auflösung |
 |---|---:|
@@ -278,6 +280,6 @@ CO2 und Pyrotechnik nutzen einen Mantaflow-Cache von etwa 22,7 GB, der nicht im 
 - **Kommerzielle Nutzung** erfordert die schriftliche Zustimmung sowohl der zuständigen Rechteinhaber von Tomorrowland als auch von Vertex Studio. Die Zustimmung nur einer Seite genügt nicht.
 - **Die Weitergabe** des Modells, der Bilder oder veränderter Fassungen erfordert die schriftliche Zustimmung von Vertex Studio.
 - **Kontakt für Lizenzanfragen**: [Support@VertexStudio.au](mailto:Support@VertexStudio.au)
-- Name, Logos und Bühnendesign von Tomorrowland gehören den jeweiligen Rechteinhabern. Diese Lizenz räumt daran keine Rechte ein.
+- Name, Logos und Bühnendesign von Tomorrowland gehören den jeweiligen Rechteinhabern. Diese Lizenz räumt daran keine Rechte ein und bedeutet keine Billigung durch Tomorrowland.
 - Einige Texturen und HDRIs stammen von [Poly Haven](https://polyhaven.com) (CC0).
 - Die im Modell eingebetteten Referenzfotos dienen nur dem Vergleich. Das Urheberrecht liegt bei den jeweiligen Autoren.
