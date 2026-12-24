@@ -1,0 +1,13 @@
+# Blender models and backups are published as release assets, not in git
+*.blend
+*.blend[0-9]*
+!cameras/cinema-cameras-r85.blend
+*.part
+
+# Simulation cache and secrets
+fluid-cache/
+*.key
+
+Thumbs.db
+desktop.ini
+.DS_Store
