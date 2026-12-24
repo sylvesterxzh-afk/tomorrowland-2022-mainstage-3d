@@ -2,7 +2,7 @@
 # Usage: put this script next to the two .part files, then run  .\join-model.ps1
 param(
     [string]$Dir = $PSScriptRoot,
-    [string]$Name = 'tml22v2-detail-r85.blend'
+    [string]$Name = 'tomorrowland-2022-mainstage-r85.blend'
 )
 $ErrorActionPreference = 'Stop'
 $expected = '6476629f18ef5086d902432f039c6199cc4295a5a42d0f147ee57a562ecae1c2'
